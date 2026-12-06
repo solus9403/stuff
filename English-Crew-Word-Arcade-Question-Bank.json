@@ -1,0 +1,6419 @@
+{
+  "schema_version": 1,
+  "source_version": "arcade-v0.25",
+  "bonuses": [
+    {
+      "id": "BONUS-headache",
+      "lesson": 10,
+      "label": "보건실",
+      "prompt": "머리가 아파요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "headache",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "어떤 증상인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "headache"
+            },
+            {
+              "id": "2",
+              "label": "stomachache"
+            },
+            {
+              "id": "3",
+              "label": "toothache"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "친구에게 알맞은 조언을 고르세요.",
+          "options": [
+            {
+              "id": "1",
+              "label": "Take a rest."
+            },
+            {
+              "id": "2",
+              "label": "Eat more candy."
+            },
+            {
+              "id": "3",
+              "label": "Run around."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-stomachache",
+      "lesson": 10,
+      "label": "보건실",
+      "prompt": "배가 아파요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "stomachache",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "어떤 증상인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "stomachache"
+            },
+            {
+              "id": "2",
+              "label": "headache"
+            },
+            {
+              "id": "3",
+              "label": "toothache"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "친구에게 알맞은 조언을 고르세요.",
+          "options": [
+            {
+              "id": "1",
+              "label": "Go and see a doctor."
+            },
+            {
+              "id": "2",
+              "label": "Eat more candy."
+            },
+            {
+              "id": "3",
+              "label": "Run around."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-toothache",
+      "lesson": 10,
+      "label": "보건실",
+      "prompt": "이가 아파요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "toothache",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "어떤 증상인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "toothache"
+            },
+            {
+              "id": "2",
+              "label": "headache"
+            },
+            {
+              "id": "3",
+              "label": "stomachache"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "친구에게 알맞은 조언을 고르세요.",
+          "options": [
+            {
+              "id": "1",
+              "label": "Go and see a dentist."
+            },
+            {
+              "id": "2",
+              "label": "Eat more candy."
+            },
+            {
+              "id": "3",
+              "label": "Run around."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-runny_nose",
+      "lesson": 10,
+      "label": "보건실",
+      "prompt": "콧물이 나요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "runny_nose",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "어떤 증상인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "runny nose"
+            },
+            {
+              "id": "2",
+              "label": "headache"
+            },
+            {
+              "id": "3",
+              "label": "stomachache"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "친구에게 알맞은 조언을 고르세요.",
+          "options": [
+            {
+              "id": "1",
+              "label": "Get some rest."
+            },
+            {
+              "id": "2",
+              "label": "Eat more candy."
+            },
+            {
+              "id": "3",
+              "label": "Run around."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-pizza",
+      "lesson": 5,
+      "label": "간식 가게",
+      "prompt": "간식으로 피자를 주문해요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "pizza",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "무슨 음식인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "pizza"
+            },
+            {
+              "id": "2",
+              "label": "a sandwich"
+            },
+            {
+              "id": "3",
+              "label": "spaghetti"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "가게에서 어떻게 주문할까요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "I'd like some pizza."
+            },
+            {
+              "id": "2",
+              "label": "Do you like pizza?"
+            },
+            {
+              "id": "3",
+              "label": "I'd like a sandwich."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-sandwich",
+      "lesson": 5,
+      "label": "간식 가게",
+      "prompt": "간식으로 샌드위치 한 개를 주문해요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "sandwich",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "무슨 음식인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "a sandwich"
+            },
+            {
+              "id": "2",
+              "label": "pizza"
+            },
+            {
+              "id": "3",
+              "label": "spaghetti"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "가게에서 어떻게 주문할까요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "I'd like a sandwich."
+            },
+            {
+              "id": "2",
+              "label": "Do you like sandwiches?"
+            },
+            {
+              "id": "3",
+              "label": "I'd like some pizza."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-spaghetti",
+      "lesson": 5,
+      "label": "간식 가게",
+      "prompt": "점심으로 스파게티를 주문해요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "spaghetti",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "무슨 음식인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "spaghetti"
+            },
+            {
+              "id": "2",
+              "label": "pizza"
+            },
+            {
+              "id": "3",
+              "label": "a sandwich"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "가게에서 어떻게 주문할까요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "I'd like some spaghetti."
+            },
+            {
+              "id": "2",
+              "label": "Do you like spaghetti?"
+            },
+            {
+              "id": "3",
+              "label": "I'd like some pizza."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-bike",
+      "lesson": 9,
+      "label": "함께하는 취미",
+      "prompt": "친구에게 같이 자전거를 타자고 해요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "bike",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "어떤 활동인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "ride a bike"
+            },
+            {
+              "id": "2",
+              "label": "take pictures"
+            },
+            {
+              "id": "3",
+              "label": "make videos"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "친구에게 어떻게 제안할까요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "Let's ride a bike."
+            },
+            {
+              "id": "2",
+              "label": "I ride a bike on Sundays."
+            },
+            {
+              "id": "3",
+              "label": "Let's take pictures."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-camera",
+      "lesson": 9,
+      "label": "함께하는 취미",
+      "prompt": "친구에게 같이 사진을 찍자고 해요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "camera",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "어떤 활동인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "take pictures"
+            },
+            {
+              "id": "2",
+              "label": "ride a bike"
+            },
+            {
+              "id": "3",
+              "label": "make videos"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "친구에게 어떻게 제안할까요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "Let's take pictures."
+            },
+            {
+              "id": "2",
+              "label": "I take pictures after school."
+            },
+            {
+              "id": "3",
+              "label": "Let's make videos."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-video",
+      "lesson": 9,
+      "label": "함께하는 취미",
+      "prompt": "친구에게 같이 영상을 만들자고 해요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "video",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "어떤 활동인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "make videos"
+            },
+            {
+              "id": "2",
+              "label": "ride a bike"
+            },
+            {
+              "id": "3",
+              "label": "take pictures"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "친구에게 어떻게 제안할까요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "Let's make videos."
+            },
+            {
+              "id": "2",
+              "label": "I make videos on Sundays."
+            },
+            {
+              "id": "3",
+              "label": "Let's ride a bike."
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-watch",
+      "lesson": 2,
+      "label": "분실물 찾기",
+      "prompt": "바닥에서 손목시계를 주웠어요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "watch",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "어떤 물건인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "watch"
+            },
+            {
+              "id": "2",
+              "label": "jacket"
+            },
+            {
+              "id": "3",
+              "label": "phone"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "누구의 물건인지 어떻게 물을까요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "Whose watch is this?"
+            },
+            {
+              "id": "2",
+              "label": "Where is my watch?"
+            },
+            {
+              "id": "3",
+              "label": "Do you have a watch?"
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    },
+    {
+      "id": "BONUS-jacket",
+      "lesson": 2,
+      "label": "분실물 찾기",
+      "prompt": "바닥에서 재킷을 주웠어요.",
+      "type": "staged_choice",
+      "bonus": true,
+      "icon": "jacket",
+      "stages": [
+        {
+          "id": "1",
+          "prompt": "어떤 물건인가요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "jacket"
+            },
+            {
+              "id": "2",
+              "label": "watch"
+            },
+            {
+              "id": "3",
+              "label": "phone"
+            }
+          ],
+          "answer": "1"
+        },
+        {
+          "id": "2",
+          "prompt": "누구의 물건인지 어떻게 물을까요?",
+          "options": [
+            {
+              "id": "1",
+              "label": "Whose jacket is this?"
+            },
+            {
+              "id": "2",
+              "label": "Where is my jacket?"
+            },
+            {
+              "id": "3",
+              "label": "Do you have a jacket?"
+            }
+          ],
+          "answer": "1"
+        }
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "number": 1,
+      "title": "Where Are You From?",
+      "missions": [
+        {
+          "name": "국기 확인",
+          "code": "COUNTRY MATCH",
+          "questions": [
+            {
+              "id": "L1-COUNTRY MATCH-1",
+              "prompt": "어느 나라의 국기인가요?",
+              "support_text": "🇧🇷 초록 바탕 · 노란 마름모 · 파란 원",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Brazil"
+                },
+                {
+                  "id": "2",
+                  "label": "Canada"
+                },
+                {
+                  "id": "3",
+                  "label": "Thailand"
+                },
+                {
+                  "id": "4",
+                  "label": "Australia"
+                }
+              ],
+              "answer": "1"
+            },
+            {
+              "id": "L1-COUNTRY MATCH-2",
+              "prompt": "어느 나라의 국기인가요?",
+              "support_text": "🇨🇦 빨강과 흰색 · 빨간 단풍잎",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Brazil"
+                },
+                {
+                  "id": "2",
+                  "label": "Canada"
+                },
+                {
+                  "id": "3",
+                  "label": "Thailand"
+                },
+                {
+                  "id": "4",
+                  "label": "Australia"
+                }
+              ],
+              "answer": "2"
+            },
+            {
+              "id": "L1-COUNTRY MATCH-3",
+              "prompt": "어느 나라의 국기인가요?",
+              "support_text": "🇹🇭 빨강 · 흰색 · 파랑 · 흰색 · 빨강",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Brazil"
+                },
+                {
+                  "id": "2",
+                  "label": "Canada"
+                },
+                {
+                  "id": "3",
+                  "label": "Thailand"
+                },
+                {
+                  "id": "4",
+                  "label": "Australia"
+                }
+              ],
+              "answer": "3"
+            },
+            {
+              "id": "L1-COUNTRY MATCH-4",
+              "prompt": "어느 나라의 국기인가요?",
+              "support_text": "🇦🇺 파란 바탕 · 왼쪽 위 십자무늬 · 흰 별",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Brazil"
+                },
+                {
+                  "id": "2",
+                  "label": "Canada"
+                },
+                {
+                  "id": "3",
+                  "label": "Thailand"
+                },
+                {
+                  "id": "4",
+                  "label": "Australia"
+                }
+              ],
+              "answer": "4"
+            }
+          ],
+          "instructions": "국기의 색과 형태를 보고 영어 국가 이름을 고르세요."
+        },
+        {
+          "name": "출신 나라 대화",
+          "code": "COUNTRY DIALOGUE",
+          "questions": [
+            {
+              "id": "L1-COUNTRY DIALOGUE-1",
+              "prompt": "Where are you from?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'm from Brazil."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Korea."
+                },
+                {
+                  "id": "3",
+                  "label": "I like Brazil."
+                }
+              ],
+              "answer": "1",
+              "cue": "나라 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "출신 나라",
+                  "value": "브라질",
+                  "icon": "flag_brazil"
+                }
+              ]
+            },
+            {
+              "id": "L1-COUNTRY DIALOGUE-2",
+              "prompt": "Where are you from?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'm from Korea."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Canada."
+                },
+                {
+                  "id": "3",
+                  "label": "I like Korea."
+                }
+              ],
+              "answer": "1",
+              "cue": "나라 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "출신 나라",
+                  "value": "한국"
+                }
+              ]
+            },
+            {
+              "id": "L1-COUNTRY DIALOGUE-3",
+              "prompt": "Where are you from?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'm from Canada."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Australia."
+                },
+                {
+                  "id": "3",
+                  "label": "I like Canada."
+                }
+              ],
+              "answer": "1",
+              "cue": "나라 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "출신 나라",
+                  "value": "캐나다",
+                  "icon": "flag_canada"
+                }
+              ]
+            },
+            {
+              "id": "L1-COUNTRY DIALOGUE-4",
+              "prompt": "Where are you from?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'm from Australia."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Brazil."
+                },
+                {
+                  "id": "3",
+                  "label": "I like Australia."
+                }
+              ],
+              "answer": "1",
+              "cue": "나라 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "출신 나라",
+                  "value": "호주",
+                  "icon": "flag_australia"
+                }
+              ]
+            }
+          ],
+          "instructions": "나라 카드를 보고 어디에서 왔는지 답하세요."
+        },
+        {
+          "name": "이름 철자 입력",
+          "code": "NAME CODE",
+          "questions": [
+            {
+              "id": "L1-NAME CODE-1",
+              "prompt": "타오",
+              "type": "text",
+              "answer": "TAO",
+              "cue": "이름의 영어 철자를 입력하세요.",
+              "icon": "tag",
+              "match_case": false,
+              "support_text": "사용할 글자   A · O · T"
+            },
+            {
+              "id": "L1-NAME CODE-2",
+              "prompt": "에린",
+              "type": "text",
+              "answer": "ERIN",
+              "cue": "이름의 영어 철자를 입력하세요.",
+              "icon": "tag",
+              "match_case": false,
+              "support_text": "사용할 글자   E · I · N · R"
+            },
+            {
+              "id": "L1-NAME CODE-3",
+              "prompt": "소민",
+              "type": "text",
+              "answer": "SOMIN",
+              "cue": "이름의 영어 철자를 입력하세요.",
+              "icon": "tag",
+              "match_case": false,
+              "support_text": "사용할 글자   I · M · N · O · S"
+            },
+            {
+              "id": "L1-NAME CODE-4",
+              "prompt": "태민",
+              "type": "text",
+              "answer": "TAEMIN",
+              "cue": "이름의 영어 철자를 입력하세요.",
+              "icon": "tag",
+              "match_case": false,
+              "support_text": "사용할 글자   A · E · I · M · N · T"
+            }
+          ],
+          "instructions": "이름의 알파벳 조각을 순서대로 배열하세요."
+        },
+        {
+          "name": "대문자 고치기",
+          "code": "PROFILE REPAIR",
+          "questions": [
+            {
+              "id": "L1-PROFILE REPAIR-1",
+              "prompt": "대문자를 고치세요: I'm from brazil.",
+              "support_text": "문장 첫 글자와 나라 이름을 확인하세요.",
+              "type": "text",
+              "match_case": true,
+              "answer": "I'm from Brazil.",
+              "cue": "대문자를 고치세요."
+            },
+            {
+              "id": "L1-PROFILE REPAIR-2",
+              "prompt": "대문자를 고치세요: i'm from Canada.",
+              "support_text": "문장 첫 글자와 나라 이름을 확인하세요.",
+              "type": "text",
+              "match_case": true,
+              "answer": "I'm from Canada.",
+              "cue": "대문자를 고치세요."
+            },
+            {
+              "id": "L1-PROFILE REPAIR-3",
+              "prompt": "대문자를 고치세요: where are you from?",
+              "support_text": "문장 첫 글자와 나라 이름을 확인하세요.",
+              "type": "text",
+              "match_case": true,
+              "answer": "Where are you from?",
+              "cue": "대문자를 고치세요."
+            },
+            {
+              "id": "L1-PROFILE REPAIR-4",
+              "prompt": "대문자를 고치세요: I'm from korea.",
+              "support_text": "문장 첫 글자와 나라 이름을 확인하세요.",
+              "type": "text",
+              "match_case": true,
+              "answer": "I'm from Korea.",
+              "cue": "대문자를 고치세요."
+            }
+          ],
+          "instructions": "문장의 대문자를 바로잡으세요."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Whose Phone Is This?",
+      "missions": [
+        {
+          "name": "분실물 주인 찾기",
+          "code": "LOST ITEM",
+          "questions": [
+            {
+              "id": "L2-LOST ITEM-1",
+              "prompt": "Whose phone is this?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "It's Inho's."
+                },
+                {
+                  "id": "2",
+                  "label": "It's Inho."
+                },
+                {
+                  "id": "3",
+                  "label": "It's Sally's."
+                },
+                {
+                  "id": "4",
+                  "label": "They're Inho's."
+                }
+              ],
+              "answer": "1",
+              "cue": "이름표에서 주인을 확인하세요.",
+              "clue_cards": [
+                {
+                  "label": "이름표",
+                  "value": "Inho",
+                  "icon": "phone"
+                }
+              ]
+            },
+            {
+              "id": "L2-LOST ITEM-2",
+              "prompt": "Whose jacket is this?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "It's Sally."
+                },
+                {
+                  "id": "2",
+                  "label": "It's Sally's."
+                },
+                {
+                  "id": "3",
+                  "label": "It's Eddy's."
+                },
+                {
+                  "id": "4",
+                  "label": "They're Sally's."
+                }
+              ],
+              "answer": "2",
+              "cue": "이름표에서 주인을 확인하세요.",
+              "clue_cards": [
+                {
+                  "label": "이름표",
+                  "value": "Sally",
+                  "icon": "jacket"
+                }
+              ]
+            },
+            {
+              "id": "L2-LOST ITEM-3",
+              "prompt": "Whose helmet is this?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "It's Eddy."
+                },
+                {
+                  "id": "2",
+                  "label": "It's Kylo's."
+                },
+                {
+                  "id": "3",
+                  "label": "It's Eddy's."
+                },
+                {
+                  "id": "4",
+                  "label": "They're Eddy's."
+                }
+              ],
+              "answer": "3",
+              "cue": "이름표에서 주인을 확인하세요.",
+              "clue_cards": [
+                {
+                  "label": "이름표",
+                  "value": "Eddy",
+                  "icon": "helmet"
+                }
+              ]
+            },
+            {
+              "id": "L2-LOST ITEM-4",
+              "prompt": "Whose watch is this?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "It's Kylo."
+                },
+                {
+                  "id": "2",
+                  "label": "It's Inho's."
+                },
+                {
+                  "id": "3",
+                  "label": "They're Kylo's."
+                },
+                {
+                  "id": "4",
+                  "label": "It's Kylo's."
+                }
+              ],
+              "answer": "4",
+              "cue": "이름표에서 주인을 확인하세요.",
+              "clue_cards": [
+                {
+                  "label": "이름표",
+                  "value": "Kylo",
+                  "icon": "watch"
+                }
+              ]
+            }
+          ],
+          "instructions": "기록을 읽고 물건의 주인을 영어로 대답하세요."
+        },
+        {
+          "name": "한 개와 여러 개",
+          "code": "THIS / THESE",
+          "questions": [
+            {
+              "id": "L2-THIS / THESE-1",
+              "prompt": "Whose phone is ___?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "this"
+                },
+                {
+                  "id": "2",
+                  "label": "these"
+                }
+              ],
+              "answer": "1",
+              "cue": "빈칸에 들어갈 말을 고르세요.",
+              "icon": "phone"
+            },
+            {
+              "id": "L2-THIS / THESE-2",
+              "prompt": "Whose helmet is ___?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "this"
+                },
+                {
+                  "id": "2",
+                  "label": "these"
+                }
+              ],
+              "answer": "1",
+              "cue": "빈칸에 들어갈 말을 고르세요.",
+              "icon": "helmet"
+            },
+            {
+              "id": "L2-THIS / THESE-3",
+              "prompt": "Whose shoes are ___?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "this"
+                },
+                {
+                  "id": "2",
+                  "label": "these"
+                }
+              ],
+              "answer": "2",
+              "cue": "빈칸에 들어갈 말을 고르세요.",
+              "icon": "shoes"
+            },
+            {
+              "id": "L2-THIS / THESE-4",
+              "prompt": "Whose glasses are ___?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "this"
+                },
+                {
+                  "id": "2",
+                  "label": "these"
+                }
+              ],
+              "answer": "2",
+              "cue": "빈칸에 들어갈 말을 고르세요.",
+              "icon": "glasses"
+            }
+          ],
+          "instructions": "물건의 수에 맞춰 빈칸을 채우세요."
+        },
+        {
+          "name": "소유 표현 고치기",
+          "code": "OWNER CODE REPAIR",
+          "questions": [
+            {
+              "id": "L2-OWNER CODE REPAIR-1",
+              "prompt": "It's Sallys.",
+              "type": "text",
+              "match_case": true,
+              "answer": "It's Sally's.",
+              "cue": "빠진 작은따옴표(’)를 넣으세요."
+            },
+            {
+              "id": "L2-OWNER CODE REPAIR-2",
+              "prompt": "It's Eddys.",
+              "type": "text",
+              "match_case": true,
+              "answer": "It's Eddy's.",
+              "cue": "빠진 작은따옴표(’)를 넣으세요."
+            },
+            {
+              "id": "L2-OWNER CODE REPAIR-3",
+              "prompt": "Theyre Kylos.",
+              "type": "text",
+              "match_case": true,
+              "answer": "They're Kylo's.",
+              "cue": "빠진 작은따옴표(’)를 넣으세요."
+            },
+            {
+              "id": "L2-OWNER CODE REPAIR-4",
+              "prompt": "It's Inhos.",
+              "type": "text",
+              "match_case": true,
+              "answer": "It's Inho's.",
+              "cue": "빠진 작은따옴표(’)를 넣으세요."
+            }
+          ],
+          "instructions": "빠진 작은따옴표를 넣어 문장을 고치세요."
+        },
+        {
+          "name": "분실물 기억하기",
+          "code": "OWNER MEMORY",
+          "questions": [
+            {
+              "id": "L2-OWNER MEMORY-1",
+              "prompt": "Whose phone is this?",
+              "preview": "Inho: phone · Sally: jacket · Eddy: helmet · Kylo: watch",
+              "type": "memory_choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Inho"
+                },
+                {
+                  "id": "2",
+                  "label": "Sally"
+                },
+                {
+                  "id": "3",
+                  "label": "Eddy"
+                },
+                {
+                  "id": "4",
+                  "label": "Kylo"
+                }
+              ],
+              "answer": "1"
+            },
+            {
+              "id": "L2-OWNER MEMORY-2",
+              "prompt": "Whose jacket is this?",
+              "preview": "Inho: phone · Sally: jacket · Eddy: helmet · Kylo: watch",
+              "type": "memory_choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Inho"
+                },
+                {
+                  "id": "2",
+                  "label": "Sally"
+                },
+                {
+                  "id": "3",
+                  "label": "Eddy"
+                },
+                {
+                  "id": "4",
+                  "label": "Kylo"
+                }
+              ],
+              "answer": "2"
+            },
+            {
+              "id": "L2-OWNER MEMORY-3",
+              "prompt": "Whose helmet is this?",
+              "preview": "Inho: phone · Sally: jacket · Eddy: helmet · Kylo: watch",
+              "type": "memory_choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Inho"
+                },
+                {
+                  "id": "2",
+                  "label": "Sally"
+                },
+                {
+                  "id": "3",
+                  "label": "Eddy"
+                },
+                {
+                  "id": "4",
+                  "label": "Kylo"
+                }
+              ],
+              "answer": "3"
+            },
+            {
+              "id": "L2-OWNER MEMORY-4",
+              "prompt": "Whose watch is this?",
+              "preview": "Inho: phone · Sally: jacket · Eddy: helmet · Kylo: watch",
+              "type": "memory_choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Inho"
+                },
+                {
+                  "id": "2",
+                  "label": "Sally"
+                },
+                {
+                  "id": "3",
+                  "label": "Eddy"
+                },
+                {
+                  "id": "4",
+                  "label": "Kylo"
+                }
+              ],
+              "answer": "4"
+            }
+          ],
+          "instructions": "기록을 먼저 기억하세요. 기록이 사라지면 물건의 주인을 고르세요."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "My Favorite Subject Is Math",
+      "missions": [
+        {
+          "name": "활동으로 과목 찾기",
+          "code": "SUBJECT SCANNER",
+          "questions": [
+            {
+              "id": "L3-SUBJECT SCANNER-1",
+              "prompt": "do experiments",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "science"
+                },
+                {
+                  "id": "2",
+                  "label": "art"
+                },
+                {
+                  "id": "3",
+                  "label": "P.E."
+                },
+                {
+                  "id": "4",
+                  "label": "music"
+                }
+              ],
+              "answer": "1",
+              "cue": "이 활동을 하는 과목은?",
+              "icon": "science"
+            },
+            {
+              "id": "L3-SUBJECT SCANNER-2",
+              "prompt": "draw pictures",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "science"
+                },
+                {
+                  "id": "2",
+                  "label": "art"
+                },
+                {
+                  "id": "3",
+                  "label": "P.E."
+                },
+                {
+                  "id": "4",
+                  "label": "music"
+                }
+              ],
+              "answer": "2",
+              "cue": "이 활동을 하는 과목은?",
+              "icon": "art"
+            },
+            {
+              "id": "L3-SUBJECT SCANNER-3",
+              "prompt": "play soccer",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "science"
+                },
+                {
+                  "id": "2",
+                  "label": "art"
+                },
+                {
+                  "id": "3",
+                  "label": "P.E."
+                },
+                {
+                  "id": "4",
+                  "label": "music"
+                }
+              ],
+              "answer": "3",
+              "cue": "이 활동을 하는 과목은?",
+              "icon": "soccer"
+            },
+            {
+              "id": "L3-SUBJECT SCANNER-4",
+              "prompt": "play the piano",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "science"
+                },
+                {
+                  "id": "2",
+                  "label": "art"
+                },
+                {
+                  "id": "3",
+                  "label": "P.E."
+                },
+                {
+                  "id": "4",
+                  "label": "music"
+                }
+              ],
+              "answer": "4",
+              "cue": "이 활동을 하는 과목은?",
+              "icon": "piano"
+            }
+          ],
+          "instructions": "수업에서 하는 활동을 보고 과목을 고르세요."
+        },
+        {
+          "name": "좋아하는 과목",
+          "code": "FAVORITE SUBJECT",
+          "questions": [
+            {
+              "id": "L3-FAVORITE SUBJECT-1",
+              "prompt": "My favorite subject ___ math.\n현재형 be동사를 넣으세요.",
+              "type": "text",
+              "match_case": false,
+              "answer": "is"
+            },
+            {
+              "id": "L3-FAVORITE SUBJECT-2",
+              "prompt": "My favorite subject ___ science.\n현재형 be동사를 넣으세요.",
+              "type": "text",
+              "match_case": false,
+              "answer": "is"
+            },
+            {
+              "id": "L3-FAVORITE SUBJECT-3",
+              "prompt": "My favorite subject ___ English.\n현재형 be동사를 넣으세요.",
+              "type": "text",
+              "match_case": false,
+              "answer": "is"
+            },
+            {
+              "id": "L3-FAVORITE SUBJECT-4",
+              "prompt": "My favorite subject ___ Korean.\n현재형 be동사를 넣으세요.",
+              "type": "text",
+              "match_case": false,
+              "answer": "is"
+            }
+          ],
+          "instructions": "빈칸에 현재형 be동사를 쓰세요."
+        },
+        {
+          "name": "과목과 활동 연결",
+          "code": "SUBJECT / ACTIVITY",
+          "questions": [
+            {
+              "id": "L3-SUBJECT / ACTIVITY-1",
+              "prompt": "science",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "do experiments"
+                },
+                {
+                  "id": "2",
+                  "label": "draw pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "play soccer"
+                },
+                {
+                  "id": "4",
+                  "label": "play the piano"
+                }
+              ],
+              "answer": "1",
+              "cue": "이 과목에서 하는 활동을 고르세요.",
+              "icon": "science"
+            },
+            {
+              "id": "L3-SUBJECT / ACTIVITY-2",
+              "prompt": "art",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "do experiments"
+                },
+                {
+                  "id": "2",
+                  "label": "draw pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "play soccer"
+                },
+                {
+                  "id": "4",
+                  "label": "play the piano"
+                }
+              ],
+              "answer": "2",
+              "cue": "이 과목에서 하는 활동을 고르세요.",
+              "icon": "art"
+            },
+            {
+              "id": "L3-SUBJECT / ACTIVITY-3",
+              "prompt": "P.E.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "do experiments"
+                },
+                {
+                  "id": "2",
+                  "label": "draw pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "play soccer"
+                },
+                {
+                  "id": "4",
+                  "label": "play the piano"
+                }
+              ],
+              "answer": "3",
+              "cue": "이 과목에서 하는 활동을 고르세요.",
+              "icon": "soccer"
+            },
+            {
+              "id": "L3-SUBJECT / ACTIVITY-4",
+              "prompt": "music",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "do experiments"
+                },
+                {
+                  "id": "2",
+                  "label": "draw pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "play soccer"
+                },
+                {
+                  "id": "4",
+                  "label": "play the piano"
+                }
+              ],
+              "answer": "4",
+              "cue": "이 과목에서 하는 활동을 고르세요.",
+              "icon": "piano"
+            }
+          ],
+          "instructions": "과목과 알맞은 활동을 연결하세요."
+        },
+        {
+          "name": "친구가 좋아하는 과목",
+          "code": "STUDENT PROFILE",
+          "questions": [
+            {
+              "id": "L3-STUDENT PROFILE-1",
+              "prompt": "I do experiments in my favorite class.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "science"
+                },
+                {
+                  "id": "2",
+                  "label": "art"
+                },
+                {
+                  "id": "3",
+                  "label": "P.E."
+                },
+                {
+                  "id": "4",
+                  "label": "music"
+                }
+              ],
+              "answer": "1",
+              "cue": "좋아하는 과목은?",
+              "icon": "science"
+            },
+            {
+              "id": "L3-STUDENT PROFILE-2",
+              "prompt": "I draw pictures in my favorite class.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "science"
+                },
+                {
+                  "id": "2",
+                  "label": "art"
+                },
+                {
+                  "id": "3",
+                  "label": "P.E."
+                },
+                {
+                  "id": "4",
+                  "label": "music"
+                }
+              ],
+              "answer": "2",
+              "cue": "좋아하는 과목은?",
+              "icon": "art"
+            },
+            {
+              "id": "L3-STUDENT PROFILE-3",
+              "prompt": "I play soccer in my favorite class.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "science"
+                },
+                {
+                  "id": "2",
+                  "label": "art"
+                },
+                {
+                  "id": "3",
+                  "label": "P.E."
+                },
+                {
+                  "id": "4",
+                  "label": "music"
+                }
+              ],
+              "answer": "3",
+              "cue": "좋아하는 과목은?",
+              "icon": "soccer"
+            },
+            {
+              "id": "L3-STUDENT PROFILE-4",
+              "prompt": "I play the piano in my favorite class.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "science"
+                },
+                {
+                  "id": "2",
+                  "label": "art"
+                },
+                {
+                  "id": "3",
+                  "label": "P.E."
+                },
+                {
+                  "id": "4",
+                  "label": "music"
+                }
+              ],
+              "answer": "4",
+              "cue": "좋아하는 과목은?",
+              "icon": "piano"
+            }
+          ],
+          "instructions": "친구의 말을 읽고 가장 좋아하는 과목을 고르세요."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "What Time Do You Go Home?",
+      "missions": [
+        {
+          "name": "시계 맞추기",
+          "code": "CLOCK CONTROL",
+          "questions": [
+            {
+              "id": "L4-CLOCK CONTROL-1",
+              "prompt": "I get up at six thirty.",
+              "type": "clock",
+              "answer": {
+                "hour": 6,
+                "minute": 30
+              }
+            },
+            {
+              "id": "L4-CLOCK CONTROL-2",
+              "prompt": "I go to school at eight twenty.",
+              "type": "clock",
+              "answer": {
+                "hour": 8,
+                "minute": 20
+              }
+            },
+            {
+              "id": "L4-CLOCK CONTROL-3",
+              "prompt": "I go home at three forty.",
+              "type": "clock",
+              "answer": {
+                "hour": 3,
+                "minute": 40
+              }
+            },
+            {
+              "id": "L4-CLOCK CONTROL-4",
+              "prompt": "I go to bed at ten.",
+              "type": "clock",
+              "answer": {
+                "hour": 10,
+                "minute": 0
+              }
+            }
+          ],
+          "instructions": "문장을 읽고 12시간제 시계의 시와 분을 맞추세요."
+        },
+        {
+          "name": "하루 일과 배열",
+          "code": "ROUTINE ORDER",
+          "questions": [
+            {
+              "id": "L4-ROUTINE ORDER-1",
+              "prompt": "하루 일과를 시간 순서대로 배열하세요.\n일과 기록 — 07:30 have breakfast / 08:20 go to school / 06:30 get up",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "get up"
+                },
+                {
+                  "id": "2",
+                  "label": "go to school"
+                },
+                {
+                  "id": "3",
+                  "label": "have breakfast"
+                }
+              ],
+              "answer": [
+                "get up",
+                "have breakfast",
+                "go to school"
+              ]
+            },
+            {
+              "id": "L4-ROUTINE ORDER-2",
+              "prompt": "방과 후 일과를 시간 순서대로 배열하세요.\n일과 기록 — 10:00 p.m. go to bed / 03:40 p.m. go home / 05:00 p.m. do my homework",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "do my homework"
+                },
+                {
+                  "id": "2",
+                  "label": "go home"
+                },
+                {
+                  "id": "3",
+                  "label": "go to bed"
+                }
+              ],
+              "answer": [
+                "go home",
+                "do my homework",
+                "go to bed"
+              ]
+            },
+            {
+              "id": "L4-ROUTINE ORDER-3",
+              "prompt": "아침부터 저녁까지 순서대로 배열하세요.\n일과 기록 — 03:40 p.m. go home / 08:20 a.m. go to school / 10:00 p.m. go to bed / 06:30 a.m. get up",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "get up"
+                },
+                {
+                  "id": "2",
+                  "label": "go home"
+                },
+                {
+                  "id": "3",
+                  "label": "go to bed"
+                },
+                {
+                  "id": "4",
+                  "label": "go to school"
+                }
+              ],
+              "answer": [
+                "get up",
+                "go to school",
+                "go home",
+                "go to bed"
+              ]
+            },
+            {
+              "id": "L4-ROUTINE ORDER-4",
+              "prompt": "일과를 시간 순서대로 배열하세요.\n일과 기록 — 08:20 a.m. go to school / 10:00 p.m. go to bed / 07:30 a.m. have breakfast / 05:00 p.m. do my homework",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "do my homework"
+                },
+                {
+                  "id": "2",
+                  "label": "go to bed"
+                },
+                {
+                  "id": "3",
+                  "label": "go to school"
+                },
+                {
+                  "id": "4",
+                  "label": "have breakfast"
+                }
+              ],
+              "answer": [
+                "have breakfast",
+                "go to school",
+                "do my homework",
+                "go to bed"
+              ]
+            }
+          ],
+          "instructions": "시각을 보고 일과를 순서대로 놓으세요."
+        },
+        {
+          "name": "시각 문장 완성",
+          "code": "TIME SENTENCE",
+          "questions": [
+            {
+              "id": "L4-TIME SENTENCE-1",
+              "prompt": "I have breakfast ___ 7:30.\n뜻: 나는 7시 30분에 아침을 먹어요.",
+              "type": "text",
+              "match_case": false,
+              "answer": "at"
+            },
+            {
+              "id": "L4-TIME SENTENCE-2",
+              "prompt": "I go home ___ 3:40.\n뜻: 나는 3시 40분에 집에 가요.",
+              "type": "text",
+              "match_case": false,
+              "answer": "at"
+            },
+            {
+              "id": "L4-TIME SENTENCE-3",
+              "prompt": "What time do you ___ home?\n뜻: 너는 몇 시에 집에 가니?",
+              "type": "text",
+              "match_case": false,
+              "answer": "go"
+            },
+            {
+              "id": "L4-TIME SENTENCE-4",
+              "prompt": "What time do you ___ up?\n뜻: 너는 몇 시에 일어나니?",
+              "type": "text",
+              "match_case": false,
+              "answer": "get"
+            }
+          ],
+          "instructions": "빈칸에 알맞은 영어 단어를 쓰세요."
+        },
+        {
+          "name": "약속 정하기",
+          "code": "APPOINTMENT",
+          "questions": [
+            {
+              "id": "L4-APPOINTMENT-1",
+              "prompt": "How about at 3:00?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sounds good."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Brazil."
+                },
+                {
+                  "id": "3",
+                  "label": "It is salty."
+                }
+              ],
+              "answer": "1",
+              "cue": "제안한 시간에 동의하세요."
+            },
+            {
+              "id": "L4-APPOINTMENT-2",
+              "prompt": "How about at 4:00?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sounds good."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Brazil."
+                },
+                {
+                  "id": "3",
+                  "label": "It is salty."
+                }
+              ],
+              "answer": "1",
+              "cue": "제안한 시간에 동의하세요."
+            },
+            {
+              "id": "L4-APPOINTMENT-3",
+              "prompt": "How about at 9:30?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sounds good."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Brazil."
+                },
+                {
+                  "id": "3",
+                  "label": "It is salty."
+                }
+              ],
+              "answer": "1",
+              "cue": "제안한 시간에 동의하세요."
+            },
+            {
+              "id": "L4-APPOINTMENT-4",
+              "prompt": "How about at 2:30?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sounds good."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Brazil."
+                },
+                {
+                  "id": "3",
+                  "label": "It is salty."
+                }
+              ],
+              "answer": "1",
+              "cue": "제안한 시간에 동의하세요."
+            }
+          ],
+          "instructions": "제안한 시간에 동의하는 응답을 고르세요."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "I'd Like a Steak",
+      "missions": [
+        {
+          "name": "식당 주문",
+          "code": "ORDER TERMINAL",
+          "questions": [
+            {
+              "id": "L5-ORDER TERMINAL-1",
+              "prompt": "I'd like a steak.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "steak",
+                  "icon": "steak"
+                },
+                {
+                  "id": "2",
+                  "label": "spaghetti",
+                  "icon": "spaghetti"
+                },
+                {
+                  "id": "3",
+                  "label": "sandwich",
+                  "icon": "sandwich"
+                },
+                {
+                  "id": "4",
+                  "label": "pizza",
+                  "icon": "pizza"
+                }
+              ],
+              "answer": "1",
+              "cue": "주문한 음식을 고르세요.",
+              "picture_choices": true
+            },
+            {
+              "id": "L5-ORDER TERMINAL-2",
+              "prompt": "I'd like spaghetti.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "steak",
+                  "icon": "steak"
+                },
+                {
+                  "id": "2",
+                  "label": "spaghetti",
+                  "icon": "spaghetti"
+                },
+                {
+                  "id": "3",
+                  "label": "sandwich",
+                  "icon": "sandwich"
+                },
+                {
+                  "id": "4",
+                  "label": "pizza",
+                  "icon": "pizza"
+                }
+              ],
+              "answer": "2",
+              "cue": "주문한 음식을 고르세요.",
+              "picture_choices": true
+            },
+            {
+              "id": "L5-ORDER TERMINAL-3",
+              "prompt": "I'd like a sandwich.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "steak",
+                  "icon": "steak"
+                },
+                {
+                  "id": "2",
+                  "label": "spaghetti",
+                  "icon": "spaghetti"
+                },
+                {
+                  "id": "3",
+                  "label": "sandwich",
+                  "icon": "sandwich"
+                },
+                {
+                  "id": "4",
+                  "label": "pizza",
+                  "icon": "pizza"
+                }
+              ],
+              "answer": "3",
+              "cue": "주문한 음식을 고르세요.",
+              "picture_choices": true
+            },
+            {
+              "id": "L5-ORDER TERMINAL-4",
+              "prompt": "I'd like a pizza.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "steak",
+                  "icon": "steak"
+                },
+                {
+                  "id": "2",
+                  "label": "spaghetti",
+                  "icon": "spaghetti"
+                },
+                {
+                  "id": "3",
+                  "label": "sandwich",
+                  "icon": "sandwich"
+                },
+                {
+                  "id": "4",
+                  "label": "pizza",
+                  "icon": "pizza"
+                }
+              ],
+              "answer": "4",
+              "cue": "주문한 음식을 고르세요.",
+              "picture_choices": true
+            }
+          ],
+          "instructions": "영어 주문에 맞는 음식 카드를 고르세요."
+        },
+        {
+          "name": "음식의 맛",
+          "code": "TASTE SENSOR",
+          "questions": [
+            {
+              "id": "L5-TASTE SENSOR-1",
+              "prompt": "설탕처럼 달아요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "sweet"
+                },
+                {
+                  "id": "2",
+                  "label": "salty"
+                },
+                {
+                  "id": "3",
+                  "label": "hot"
+                }
+              ],
+              "answer": "1",
+              "cue": "맛을 나타내는 영어를 고르세요.",
+              "icon": "sugar"
+            },
+            {
+              "id": "L5-TASTE SENSOR-2",
+              "prompt": "소금이 많아요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "sweet"
+                },
+                {
+                  "id": "2",
+                  "label": "salty"
+                },
+                {
+                  "id": "3",
+                  "label": "hot"
+                }
+              ],
+              "answer": "2",
+              "cue": "맛을 나타내는 영어를 고르세요.",
+              "icon": "salt"
+            },
+            {
+              "id": "L5-TASTE SENSOR-3",
+              "prompt": "고추처럼 매워요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "sweet"
+                },
+                {
+                  "id": "2",
+                  "label": "salty"
+                },
+                {
+                  "id": "3",
+                  "label": "hot"
+                }
+              ],
+              "answer": "3",
+              "cue": "맛을 나타내는 영어를 고르세요.",
+              "icon": "pepper"
+            },
+            {
+              "id": "L5-TASTE SENSOR-4",
+              "prompt": "꿀처럼 달아요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "sweet"
+                },
+                {
+                  "id": "2",
+                  "label": "salty"
+                },
+                {
+                  "id": "3",
+                  "label": "hot"
+                }
+              ],
+              "answer": "1",
+              "cue": "맛을 나타내는 영어를 고르세요.",
+              "icon": "honey"
+            }
+          ],
+          "instructions": "설명에 맞는 맛을 고르세요."
+        },
+        {
+          "name": "음식 이름 맞추기",
+          "code": "FOOD CODE",
+          "questions": [
+            {
+              "id": "L5-FOOD CODE-1",
+              "prompt": "샌드위치",
+              "type": "text",
+              "answer": "sandwich",
+              "match_case": false,
+              "icon": "sandwich",
+              "cue": "그림에 나온 음식의 영어 철자를 입력하세요."
+            },
+            {
+              "id": "L5-FOOD CODE-2",
+              "prompt": "피자",
+              "type": "text",
+              "answer": "pizza",
+              "match_case": false,
+              "icon": "pizza",
+              "cue": "그림에 나온 음식의 영어 철자를 입력하세요."
+            },
+            {
+              "id": "L5-FOOD CODE-3",
+              "prompt": "스테이크",
+              "type": "text",
+              "answer": "steak",
+              "match_case": false,
+              "icon": "steak",
+              "cue": "그림에 나온 음식의 영어 철자를 입력하세요."
+            },
+            {
+              "id": "L5-FOOD CODE-4",
+              "prompt": "스파게티",
+              "type": "text",
+              "answer": "spaghetti",
+              "match_case": false,
+              "icon": "spaghetti",
+              "cue": "그림에 나온 음식의 영어 철자를 입력하세요."
+            }
+          ],
+          "instructions": "글자 카드를 모두 써서 그림 속 음식의 이름을 만드세요."
+        },
+        {
+          "name": "음식과 맛 말하기",
+          "code": "RESTAURANT DIALOGUE",
+          "questions": [
+            {
+              "id": "L5-RESTAURANT DIALOGUE-1",
+              "prompt": "음식과 맛이 맞는 문장은?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'd like some salty steak, please."
+                },
+                {
+                  "id": "2",
+                  "label": "I'd like some sweet steak, please."
+                },
+                {
+                  "id": "3",
+                  "label": "I'd like some salty pizza, please."
+                }
+              ],
+              "answer": "1",
+              "clue_cards": [
+                {
+                  "label": "주문",
+                  "value": "스테이크",
+                  "icon": "steak"
+                },
+                {
+                  "label": "맛",
+                  "value": "짭짤함",
+                  "icon": "salt"
+                }
+              ]
+            },
+            {
+              "id": "L5-RESTAURANT DIALOGUE-2",
+              "prompt": "음식과 맛이 맞는 문장은?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'd like some hot spaghetti, please."
+                },
+                {
+                  "id": "2",
+                  "label": "I'd like some salty spaghetti, please."
+                },
+                {
+                  "id": "3",
+                  "label": "I'd like some hot steak, please."
+                }
+              ],
+              "answer": "1",
+              "clue_cards": [
+                {
+                  "label": "주문",
+                  "value": "스파게티",
+                  "icon": "spaghetti"
+                },
+                {
+                  "label": "맛",
+                  "value": "매콤함",
+                  "icon": "pepper"
+                }
+              ]
+            },
+            {
+              "id": "L5-RESTAURANT DIALOGUE-3",
+              "prompt": "음식과 맛이 맞는 문장은?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'd like a salty sandwich, please."
+                },
+                {
+                  "id": "2",
+                  "label": "I'd like a sweet sandwich, please."
+                },
+                {
+                  "id": "3",
+                  "label": "I'd like some salty steak, please."
+                }
+              ],
+              "answer": "1",
+              "clue_cards": [
+                {
+                  "label": "주문",
+                  "value": "샌드위치",
+                  "icon": "sandwich"
+                },
+                {
+                  "label": "맛",
+                  "value": "짭짤함",
+                  "icon": "salt"
+                }
+              ]
+            },
+            {
+              "id": "L5-RESTAURANT DIALOGUE-4",
+              "prompt": "음식과 맛이 맞는 문장은?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'd like some salty pizza, please."
+                },
+                {
+                  "id": "2",
+                  "label": "I'd like some sweet pizza, please."
+                },
+                {
+                  "id": "3",
+                  "label": "I'd like some salty steak, please."
+                }
+              ],
+              "answer": "1",
+              "clue_cards": [
+                {
+                  "label": "주문",
+                  "value": "피자",
+                  "icon": "pizza"
+                },
+                {
+                  "label": "맛",
+                  "value": "짭짤함",
+                  "icon": "salt"
+                }
+              ]
+            }
+          ],
+          "instructions": "음식 카드와 맛 카드에 모두 맞는 문장을 고르세요."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "What's in the Kitchen?",
+      "missions": [
+        {
+          "name": "방에 있는 물건",
+          "code": "ROOM SCANNER",
+          "questions": [
+            {
+              "id": "L6-ROOM SCANNER-1",
+              "prompt": "What's in the kitchen?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "stove"
+                },
+                {
+                  "id": "2",
+                  "label": "bed"
+                },
+                {
+                  "id": "3",
+                  "label": "mirror"
+                },
+                {
+                  "id": "4",
+                  "label": "dog"
+                }
+              ],
+              "answer": "1",
+              "cue": "해당 방의 카드를 보세요.",
+              "clue_cards": [
+                {
+                  "label": "kitchen",
+                  "icon": "stove"
+                },
+                {
+                  "label": "bedroom",
+                  "icon": "bed"
+                },
+                {
+                  "label": "bathroom",
+                  "icon": "mirror"
+                },
+                {
+                  "label": "garden",
+                  "icon": "dog"
+                }
+              ],
+              "focus": "kitchen"
+            },
+            {
+              "id": "L6-ROOM SCANNER-2",
+              "prompt": "What's in the bedroom?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "stove"
+                },
+                {
+                  "id": "2",
+                  "label": "bed"
+                },
+                {
+                  "id": "3",
+                  "label": "mirror"
+                },
+                {
+                  "id": "4",
+                  "label": "dog"
+                }
+              ],
+              "answer": "2",
+              "cue": "해당 방의 카드를 보세요.",
+              "clue_cards": [
+                {
+                  "label": "kitchen",
+                  "icon": "stove"
+                },
+                {
+                  "label": "bedroom",
+                  "icon": "bed"
+                },
+                {
+                  "label": "bathroom",
+                  "icon": "mirror"
+                },
+                {
+                  "label": "garden",
+                  "icon": "dog"
+                }
+              ],
+              "focus": "bedroom"
+            },
+            {
+              "id": "L6-ROOM SCANNER-3",
+              "prompt": "What's in the bathroom?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "stove"
+                },
+                {
+                  "id": "2",
+                  "label": "bed"
+                },
+                {
+                  "id": "3",
+                  "label": "mirror"
+                },
+                {
+                  "id": "4",
+                  "label": "dog"
+                }
+              ],
+              "answer": "3",
+              "cue": "해당 방의 카드를 보세요.",
+              "clue_cards": [
+                {
+                  "label": "kitchen",
+                  "icon": "stove"
+                },
+                {
+                  "label": "bedroom",
+                  "icon": "bed"
+                },
+                {
+                  "label": "bathroom",
+                  "icon": "mirror"
+                },
+                {
+                  "label": "garden",
+                  "icon": "dog"
+                }
+              ],
+              "focus": "bathroom"
+            },
+            {
+              "id": "L6-ROOM SCANNER-4",
+              "prompt": "What's in the garden?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "stove"
+                },
+                {
+                  "id": "2",
+                  "label": "bed"
+                },
+                {
+                  "id": "3",
+                  "label": "mirror"
+                },
+                {
+                  "id": "4",
+                  "label": "dog"
+                }
+              ],
+              "answer": "4",
+              "cue": "해당 방의 카드를 보세요.",
+              "clue_cards": [
+                {
+                  "label": "kitchen",
+                  "icon": "stove"
+                },
+                {
+                  "label": "bedroom",
+                  "icon": "bed"
+                },
+                {
+                  "label": "bathroom",
+                  "icon": "mirror"
+                },
+                {
+                  "label": "garden",
+                  "icon": "dog"
+                }
+              ],
+              "focus": "garden"
+            }
+          ],
+          "instructions": "방 카드를 읽고 물건을 찾으세요."
+        },
+        {
+          "name": "물건과 개수",
+          "code": "THERE IS / THERE ARE",
+          "questions": [
+            {
+              "id": "L6-THERE IS / THERE ARE-1",
+              "prompt": "1개",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "There is a stove."
+                },
+                {
+                  "id": "2",
+                  "label": "There are a stove."
+                }
+              ],
+              "answer": "1",
+              "cue": "그림과 개수에 맞는 문장을 고르세요.",
+              "icon": "stove"
+            },
+            {
+              "id": "L6-THERE IS / THERE ARE-2",
+              "prompt": "3개",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "There is three chairs."
+                },
+                {
+                  "id": "2",
+                  "label": "There are three chairs."
+                }
+              ],
+              "answer": "2",
+              "cue": "그림과 개수에 맞는 문장을 고르세요.",
+              "icon": "chair"
+            },
+            {
+              "id": "L6-THERE IS / THERE ARE-3",
+              "prompt": "2개",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "There are two beds."
+                },
+                {
+                  "id": "2",
+                  "label": "There is two beds."
+                }
+              ],
+              "answer": "1",
+              "cue": "그림과 개수에 맞는 문장을 고르세요.",
+              "icon": "bed"
+            },
+            {
+              "id": "L6-THERE IS / THERE ARE-4",
+              "prompt": "1개",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "There is a TV."
+                },
+                {
+                  "id": "2",
+                  "label": "There are a TV."
+                }
+              ],
+              "answer": "1",
+              "cue": "그림과 개수에 맞는 문장을 고르세요.",
+              "icon": "TV"
+            }
+          ],
+          "instructions": "물건과 개수에 맞는 문장을 고르세요."
+        },
+        {
+          "name": "허락 구하기",
+          "code": "PERMISSION",
+          "questions": [
+            {
+              "id": "L6-PERMISSION-1",
+              "prompt": "May I come in?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sure."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Canada."
+                },
+                {
+                  "id": "3",
+                  "label": "It is salty."
+                }
+              ],
+              "answer": "1",
+              "cue": "허락하는 대답을 고르세요."
+            },
+            {
+              "id": "L6-PERMISSION-2",
+              "prompt": "May I sit here?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sure."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Canada."
+                },
+                {
+                  "id": "3",
+                  "label": "It is salty."
+                }
+              ],
+              "answer": "1",
+              "cue": "허락하는 대답을 고르세요."
+            },
+            {
+              "id": "L6-PERMISSION-3",
+              "prompt": "May I touch them?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sure."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Canada."
+                },
+                {
+                  "id": "3",
+                  "label": "It is salty."
+                }
+              ],
+              "answer": "1",
+              "cue": "허락하는 대답을 고르세요."
+            },
+            {
+              "id": "L6-PERMISSION-4",
+              "prompt": "May I open the door?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sure."
+                },
+                {
+                  "id": "2",
+                  "label": "I'm from Canada."
+                },
+                {
+                  "id": "3",
+                  "label": "It is salty."
+                }
+              ],
+              "answer": "1",
+              "cue": "허락하는 대답을 고르세요."
+            }
+          ],
+          "instructions": "부탁을 들어주는 대답을 고르세요."
+        },
+        {
+          "name": "방 꾸미기",
+          "code": "ROOM REPAIR",
+          "questions": [
+            {
+              "id": "L6-ROOM REPAIR-1",
+              "prompt": "There is a bed.",
+              "type": "item_count",
+              "items": [
+                "bed",
+                "chair",
+                "stove",
+                "TV"
+              ],
+              "answer": {
+                "item": "bed",
+                "count": 1
+              },
+              "picture_choices": true
+            },
+            {
+              "id": "L6-ROOM REPAIR-2",
+              "prompt": "There are two chairs.",
+              "type": "item_count",
+              "items": [
+                "bed",
+                "chair",
+                "stove",
+                "TV"
+              ],
+              "answer": {
+                "item": "chair",
+                "count": 2
+              },
+              "picture_choices": true
+            },
+            {
+              "id": "L6-ROOM REPAIR-3",
+              "prompt": "There are three beds.",
+              "type": "item_count",
+              "items": [
+                "bed",
+                "chair",
+                "stove",
+                "TV"
+              ],
+              "answer": {
+                "item": "bed",
+                "count": 3
+              },
+              "picture_choices": true
+            },
+            {
+              "id": "L6-ROOM REPAIR-4",
+              "prompt": "There is a stove.",
+              "type": "item_count",
+              "items": [
+                "bed",
+                "chair",
+                "stove",
+                "TV"
+              ],
+              "answer": {
+                "item": "stove",
+                "count": 1
+              },
+              "picture_choices": true
+            }
+          ],
+          "instructions": "영어 문장에 맞게 물건을 놓으세요."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "I Went on a Trip",
+      "missions": [
+        {
+          "name": "과거형 연결",
+          "code": "PAST TENSE CORE",
+          "questions": [
+            {
+              "id": "L7-PAST TENSE CORE-1",
+              "prompt": "go",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "went"
+                },
+                {
+                  "id": "2",
+                  "label": "ate"
+                },
+                {
+                  "id": "3",
+                  "label": "rode"
+                },
+                {
+                  "id": "4",
+                  "label": "played"
+                }
+              ],
+              "answer": "1",
+              "cue": "이 동사의 과거형을 고르세요."
+            },
+            {
+              "id": "L7-PAST TENSE CORE-2",
+              "prompt": "eat",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "went"
+                },
+                {
+                  "id": "2",
+                  "label": "ate"
+                },
+                {
+                  "id": "3",
+                  "label": "rode"
+                },
+                {
+                  "id": "4",
+                  "label": "played"
+                }
+              ],
+              "answer": "2",
+              "cue": "이 동사의 과거형을 고르세요."
+            },
+            {
+              "id": "L7-PAST TENSE CORE-3",
+              "prompt": "ride",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "went"
+                },
+                {
+                  "id": "2",
+                  "label": "ate"
+                },
+                {
+                  "id": "3",
+                  "label": "rode"
+                },
+                {
+                  "id": "4",
+                  "label": "played"
+                }
+              ],
+              "answer": "3",
+              "cue": "이 동사의 과거형을 고르세요."
+            },
+            {
+              "id": "L7-PAST TENSE CORE-4",
+              "prompt": "play",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "went"
+                },
+                {
+                  "id": "2",
+                  "label": "ate"
+                },
+                {
+                  "id": "3",
+                  "label": "rode"
+                },
+                {
+                  "id": "4",
+                  "label": "played"
+                }
+              ],
+              "answer": "4",
+              "cue": "이 동사의 과거형을 고르세요."
+            }
+          ],
+          "instructions": "주어진 동사와 맞는 과거형을 고르세요."
+        },
+        {
+          "name": "지난 활동 확인",
+          "code": "PAST EVENT",
+          "questions": [
+            {
+              "id": "L7-PAST EVENT-1",
+              "prompt": "배를 탔어요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I rode in a boat."
+                },
+                {
+                  "id": "2",
+                  "label": "I watched a movie."
+                },
+                {
+                  "id": "3",
+                  "label": "I went on a trip."
+                },
+                {
+                  "id": "4",
+                  "label": "I played tennis."
+                }
+              ],
+              "answer": "1"
+            },
+            {
+              "id": "L7-PAST EVENT-2",
+              "prompt": "영화를 봤어요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I rode in a boat."
+                },
+                {
+                  "id": "2",
+                  "label": "I watched a movie."
+                },
+                {
+                  "id": "3",
+                  "label": "I went on a trip."
+                },
+                {
+                  "id": "4",
+                  "label": "I played tennis."
+                }
+              ],
+              "answer": "2"
+            },
+            {
+              "id": "L7-PAST EVENT-3",
+              "prompt": "여행을 갔어요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I rode in a boat."
+                },
+                {
+                  "id": "2",
+                  "label": "I watched a movie."
+                },
+                {
+                  "id": "3",
+                  "label": "I went on a trip."
+                },
+                {
+                  "id": "4",
+                  "label": "I played tennis."
+                }
+              ],
+              "answer": "3"
+            },
+            {
+              "id": "L7-PAST EVENT-4",
+              "prompt": "테니스를 쳤어요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I rode in a boat."
+                },
+                {
+                  "id": "2",
+                  "label": "I watched a movie."
+                },
+                {
+                  "id": "3",
+                  "label": "I went on a trip."
+                },
+                {
+                  "id": "4",
+                  "label": "I played tennis."
+                }
+              ],
+              "answer": "4"
+            }
+          ],
+          "instructions": "지난 일을 나타내는 알맞은 영어 문장을 고르세요."
+        },
+        {
+          "name": "지난 일 묻고 답하기",
+          "code": "TIME LOG",
+          "questions": [
+            {
+              "id": "L7-TIME LOG-1",
+              "prompt": "What did you do yesterday?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I went on a trip."
+                },
+                {
+                  "id": "2",
+                  "label": "I rode in a boat."
+                },
+                {
+                  "id": "3",
+                  "label": "I watched a movie."
+                }
+              ],
+              "answer": "1",
+              "cue": "활동 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "지난 활동",
+                  "value": "여행을 갔어요",
+                  "icon": "trip"
+                }
+              ]
+            },
+            {
+              "id": "L7-TIME LOG-2",
+              "prompt": "What did you do last weekend?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I rode in a boat."
+                },
+                {
+                  "id": "2",
+                  "label": "I watched a movie."
+                },
+                {
+                  "id": "3",
+                  "label": "I played tennis."
+                }
+              ],
+              "answer": "1",
+              "cue": "활동 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "지난 활동",
+                  "value": "배를 탔어요",
+                  "icon": "boat"
+                }
+              ]
+            },
+            {
+              "id": "L7-TIME LOG-3",
+              "prompt": "What did you do during the summer?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I watched a movie."
+                },
+                {
+                  "id": "2",
+                  "label": "I played tennis."
+                },
+                {
+                  "id": "3",
+                  "label": "I went on a trip."
+                }
+              ],
+              "answer": "1",
+              "cue": "활동 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "지난 활동",
+                  "value": "영화를 봤어요",
+                  "icon": "movie"
+                }
+              ]
+            },
+            {
+              "id": "L7-TIME LOG-4",
+              "prompt": "What did you do last Sunday?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I played tennis."
+                },
+                {
+                  "id": "2",
+                  "label": "I went on a trip."
+                },
+                {
+                  "id": "3",
+                  "label": "I rode in a boat."
+                }
+              ],
+              "answer": "1",
+              "cue": "활동 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "지난 활동",
+                  "value": "테니스를 쳤어요",
+                  "icon": "tennis"
+                }
+              ]
+            }
+          ],
+          "instructions": "활동 카드를 보고 지난 일에 대해 답하세요."
+        },
+        {
+          "name": "여행 기록 순서 맞추기",
+          "code": "TRAVEL LOG",
+          "questions": [
+            {
+              "id": "L7-TRAVEL LOG-1",
+              "prompt": "09:00 rode in a boat / 12:00 ate delicious food / 15:00 went to the market",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "ate delicious food"
+                },
+                {
+                  "id": "2",
+                  "label": "rode in a boat"
+                },
+                {
+                  "id": "3",
+                  "label": "went to the market"
+                }
+              ],
+              "answer": [
+                "rode in a boat",
+                "ate delicious food",
+                "went to the market"
+              ]
+            },
+            {
+              "id": "L7-TRAVEL LOG-2",
+              "prompt": "10:00 went to the market / 13:00 rode in a boat / 19:00 watched a movie",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "rode in a boat"
+                },
+                {
+                  "id": "2",
+                  "label": "watched a movie"
+                },
+                {
+                  "id": "3",
+                  "label": "went to the market"
+                }
+              ],
+              "answer": [
+                "went to the market",
+                "rode in a boat",
+                "watched a movie"
+              ]
+            },
+            {
+              "id": "L7-TRAVEL LOG-3",
+              "prompt": "08:00 ate delicious food / 11:00 visited a museum / 16:00 played tennis",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "ate delicious food"
+                },
+                {
+                  "id": "2",
+                  "label": "played tennis"
+                },
+                {
+                  "id": "3",
+                  "label": "visited a museum"
+                }
+              ],
+              "answer": [
+                "ate delicious food",
+                "visited a museum",
+                "played tennis"
+              ]
+            },
+            {
+              "id": "L7-TRAVEL LOG-4",
+              "prompt": "09:00 watched a movie / 14:00 went to the market / 18:00 ate delicious food",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "ate delicious food"
+                },
+                {
+                  "id": "2",
+                  "label": "watched a movie"
+                },
+                {
+                  "id": "3",
+                  "label": "went to the market"
+                }
+              ],
+              "answer": [
+                "watched a movie",
+                "went to the market",
+                "ate delicious food"
+              ]
+            }
+          ],
+          "instructions": "기록에 나온 시각을 근거로 활동 조각을 순서대로 배열하세요."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "What Does He Look Like?",
+      "missions": [
+        {
+          "name": "친구 찾기",
+          "code": "SUSPECT IDENTIFICATION",
+          "questions": [
+            {
+              "id": "L8-SUSPECT IDENTIFICATION-1",
+              "prompt": "He has short, curly brown hair and brown eyes.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Short, curly brown hair\nBrown eyes · Yellow T-shirt",
+                  "icon": "student_yellow"
+                },
+                {
+                  "id": "2",
+                  "label": "Long, straight brown hair\nBlue eyes · Blue T-shirt",
+                  "icon": "student_blue"
+                },
+                {
+                  "id": "3",
+                  "label": "Short, straight black hair\nRed T-shirt",
+                  "icon": "student_red"
+                },
+                {
+                  "id": "4",
+                  "label": "Short, curly black hair\nPink T-shirt",
+                  "icon": "student_pink"
+                }
+              ],
+              "answer": "1",
+              "cue": "설명에 맞는 친구를 고르세요.",
+              "picture_choices": true
+            },
+            {
+              "id": "L8-SUSPECT IDENTIFICATION-2",
+              "prompt": "She has long, straight brown hair and blue eyes.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Short, curly brown hair\nBrown eyes · Yellow T-shirt",
+                  "icon": "student_yellow"
+                },
+                {
+                  "id": "2",
+                  "label": "Long, straight brown hair\nBlue eyes · Blue T-shirt",
+                  "icon": "student_blue"
+                },
+                {
+                  "id": "3",
+                  "label": "Short, straight black hair\nRed T-shirt",
+                  "icon": "student_red"
+                },
+                {
+                  "id": "4",
+                  "label": "Short, curly black hair\nPink T-shirt",
+                  "icon": "student_pink"
+                }
+              ],
+              "answer": "2",
+              "cue": "설명에 맞는 친구를 고르세요.",
+              "picture_choices": true
+            },
+            {
+              "id": "L8-SUSPECT IDENTIFICATION-3",
+              "prompt": "He has short, straight black hair.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Short, curly brown hair\nBrown eyes · Yellow T-shirt",
+                  "icon": "student_yellow"
+                },
+                {
+                  "id": "2",
+                  "label": "Long, straight brown hair\nBlue eyes · Blue T-shirt",
+                  "icon": "student_blue"
+                },
+                {
+                  "id": "3",
+                  "label": "Short, straight black hair\nRed T-shirt",
+                  "icon": "student_red"
+                },
+                {
+                  "id": "4",
+                  "label": "Short, curly black hair\nPink T-shirt",
+                  "icon": "student_pink"
+                }
+              ],
+              "answer": "3",
+              "cue": "설명에 맞는 친구를 고르세요.",
+              "picture_choices": true
+            },
+            {
+              "id": "L8-SUSPECT IDENTIFICATION-4",
+              "prompt": "She has short, curly black hair.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Short, curly brown hair\nBrown eyes · Yellow T-shirt",
+                  "icon": "student_yellow"
+                },
+                {
+                  "id": "2",
+                  "label": "Long, straight brown hair\nBlue eyes · Blue T-shirt",
+                  "icon": "student_blue"
+                },
+                {
+                  "id": "3",
+                  "label": "Short, straight black hair\nRed T-shirt",
+                  "icon": "student_red"
+                },
+                {
+                  "id": "4",
+                  "label": "Short, curly black hair\nPink T-shirt",
+                  "icon": "student_pink"
+                }
+              ],
+              "answer": "4",
+              "cue": "설명에 맞는 친구를 고르세요.",
+              "picture_choices": true
+            }
+          ],
+          "instructions": "영어 설명에 맞는 친구를 고르세요."
+        },
+        {
+          "name": "옷차림 찾기",
+          "code": "CLOTHING IDENTIFICATION",
+          "questions": [
+            {
+              "id": "L8-CLOTHING IDENTIFICATION-1",
+              "prompt": "What is it?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "yellow T-shirt"
+                },
+                {
+                  "id": "2",
+                  "label": "brown pants"
+                },
+                {
+                  "id": "3",
+                  "label": "blue shorts"
+                },
+                {
+                  "id": "4",
+                  "label": "pink shoes"
+                }
+              ],
+              "answer": "1",
+              "cue": "그림에 맞는 옷차림을 고르세요.",
+              "icon": "yellow_tee"
+            },
+            {
+              "id": "L8-CLOTHING IDENTIFICATION-2",
+              "prompt": "What are they?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "yellow T-shirt"
+                },
+                {
+                  "id": "2",
+                  "label": "brown pants"
+                },
+                {
+                  "id": "3",
+                  "label": "blue shorts"
+                },
+                {
+                  "id": "4",
+                  "label": "pink shoes"
+                }
+              ],
+              "answer": "2",
+              "cue": "그림에 맞는 옷차림을 고르세요.",
+              "icon": "brown_pants"
+            },
+            {
+              "id": "L8-CLOTHING IDENTIFICATION-3",
+              "prompt": "What are they?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "yellow T-shirt"
+                },
+                {
+                  "id": "2",
+                  "label": "brown pants"
+                },
+                {
+                  "id": "3",
+                  "label": "blue shorts"
+                },
+                {
+                  "id": "4",
+                  "label": "pink shoes"
+                }
+              ],
+              "answer": "3",
+              "cue": "그림에 맞는 옷차림을 고르세요.",
+              "icon": "blue_shorts"
+            },
+            {
+              "id": "L8-CLOTHING IDENTIFICATION-4",
+              "prompt": "What are they?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "yellow T-shirt"
+                },
+                {
+                  "id": "2",
+                  "label": "brown pants"
+                },
+                {
+                  "id": "3",
+                  "label": "blue shorts"
+                },
+                {
+                  "id": "4",
+                  "label": "pink shoes"
+                }
+              ],
+              "answer": "4",
+              "cue": "그림에 맞는 옷차림을 고르세요.",
+              "icon": "pink_shoes"
+            }
+          ],
+          "instructions": "그림과 같은 옷차림을 고르세요."
+        },
+        {
+          "name": "인물 설명 만들기",
+          "code": "DESCRIPTION REPAIR",
+          "questions": [
+            {
+              "id": "L8-DESCRIPTION REPAIR-1",
+              "prompt": "인물 설명 문장을 완성하세요.",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "curly"
+                },
+                {
+                  "id": "2",
+                  "label": "hair."
+                },
+                {
+                  "id": "3",
+                  "label": "has"
+                },
+                {
+                  "id": "4",
+                  "label": "He"
+                },
+                {
+                  "id": "5",
+                  "label": "short"
+                }
+              ],
+              "answer": [
+                "He",
+                "has",
+                "short",
+                "curly",
+                "hair."
+              ],
+              "icon": "student_yellow"
+            },
+            {
+              "id": "L8-DESCRIPTION REPAIR-2",
+              "prompt": "인물 설명 문장을 완성하세요.",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "blue"
+                },
+                {
+                  "id": "2",
+                  "label": "eyes."
+                },
+                {
+                  "id": "3",
+                  "label": "has"
+                },
+                {
+                  "id": "4",
+                  "label": "She"
+                }
+              ],
+              "answer": [
+                "She",
+                "has",
+                "blue",
+                "eyes."
+              ],
+              "icon": "student_blue"
+            },
+            {
+              "id": "L8-DESCRIPTION REPAIR-3",
+              "prompt": "인물 설명 문장을 완성하세요.",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "a"
+                },
+                {
+                  "id": "2",
+                  "label": "She's"
+                },
+                {
+                  "id": "3",
+                  "label": "T-shirt."
+                },
+                {
+                  "id": "4",
+                  "label": "wearing"
+                },
+                {
+                  "id": "5",
+                  "label": "yellow"
+                }
+              ],
+              "answer": [
+                "She's",
+                "wearing",
+                "a",
+                "yellow",
+                "T-shirt."
+              ],
+              "icon": "student_yellow"
+            },
+            {
+              "id": "L8-DESCRIPTION REPAIR-4",
+              "prompt": "인물 설명 문장을 완성하세요.",
+              "type": "order",
+              "tiles": [
+                {
+                  "id": "1",
+                  "label": "brown"
+                },
+                {
+                  "id": "2",
+                  "label": "eyes."
+                },
+                {
+                  "id": "3",
+                  "label": "has"
+                },
+                {
+                  "id": "4",
+                  "label": "He"
+                }
+              ],
+              "answer": [
+                "He",
+                "has",
+                "brown",
+                "eyes."
+              ],
+              "icon": "student_yellow"
+            }
+          ],
+          "instructions": "단어 카드를 순서대로 놓아 인물을 설명하세요."
+        },
+        {
+          "name": "친구 기억하기",
+          "code": "CCTV MEMORY",
+          "questions": [
+            {
+              "id": "L8-CCTV MEMORY-1",
+              "prompt": "Which student did you see?",
+              "preview": "Short, curly brown hair\nBrown eyes · Yellow T-shirt",
+              "type": "memory_choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Short, curly brown hair\nBrown eyes · Yellow T-shirt",
+                  "icon": "student_yellow"
+                },
+                {
+                  "id": "2",
+                  "label": "Long, straight brown hair\nBlue eyes · Blue T-shirt",
+                  "icon": "student_blue"
+                },
+                {
+                  "id": "3",
+                  "label": "Short, straight black hair\nRed T-shirt",
+                  "icon": "student_red"
+                },
+                {
+                  "id": "4",
+                  "label": "Short, curly black hair\nPink T-shirt",
+                  "icon": "student_pink"
+                }
+              ],
+              "answer": "1",
+              "cue": "방금 본 친구를 고르세요.",
+              "preview_icon": "student_yellow"
+            },
+            {
+              "id": "L8-CCTV MEMORY-2",
+              "prompt": "Which student did you see?",
+              "preview": "Long, straight brown hair\nBlue eyes · Blue T-shirt",
+              "type": "memory_choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Short, curly brown hair\nBrown eyes · Yellow T-shirt",
+                  "icon": "student_yellow"
+                },
+                {
+                  "id": "2",
+                  "label": "Long, straight brown hair\nBlue eyes · Blue T-shirt",
+                  "icon": "student_blue"
+                },
+                {
+                  "id": "3",
+                  "label": "Short, straight black hair\nRed T-shirt",
+                  "icon": "student_red"
+                },
+                {
+                  "id": "4",
+                  "label": "Short, curly black hair\nPink T-shirt",
+                  "icon": "student_pink"
+                }
+              ],
+              "answer": "2",
+              "cue": "방금 본 친구를 고르세요.",
+              "preview_icon": "student_blue"
+            },
+            {
+              "id": "L8-CCTV MEMORY-3",
+              "prompt": "Which student did you see?",
+              "preview": "Short, straight black hair\nRed T-shirt",
+              "type": "memory_choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Short, curly brown hair\nBrown eyes · Yellow T-shirt",
+                  "icon": "student_yellow"
+                },
+                {
+                  "id": "2",
+                  "label": "Long, straight brown hair\nBlue eyes · Blue T-shirt",
+                  "icon": "student_blue"
+                },
+                {
+                  "id": "3",
+                  "label": "Short, straight black hair\nRed T-shirt",
+                  "icon": "student_red"
+                },
+                {
+                  "id": "4",
+                  "label": "Short, curly black hair\nPink T-shirt",
+                  "icon": "student_pink"
+                }
+              ],
+              "answer": "3",
+              "cue": "방금 본 친구를 고르세요.",
+              "preview_icon": "student_red"
+            },
+            {
+              "id": "L8-CCTV MEMORY-4",
+              "prompt": "Which student did you see?",
+              "preview": "Short, curly black hair\nPink T-shirt",
+              "type": "memory_choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Short, curly brown hair\nBrown eyes · Yellow T-shirt",
+                  "icon": "student_yellow"
+                },
+                {
+                  "id": "2",
+                  "label": "Long, straight brown hair\nBlue eyes · Blue T-shirt",
+                  "icon": "student_blue"
+                },
+                {
+                  "id": "3",
+                  "label": "Short, straight black hair\nRed T-shirt",
+                  "icon": "student_red"
+                },
+                {
+                  "id": "4",
+                  "label": "Short, curly black hair\nPink T-shirt",
+                  "icon": "student_pink"
+                }
+              ],
+              "answer": "4",
+              "cue": "방금 본 친구를 고르세요.",
+              "preview_icon": "student_pink"
+            }
+          ],
+          "instructions": "친구의 얼굴과 옷을 기억하고 같은 친구를 고르세요."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "I Ride a Bike",
+      "missions": [
+        {
+          "name": "여가 활동 연결",
+          "code": "FREE TIME MATCH",
+          "questions": [
+            {
+              "id": "L9-FREE TIME MATCH-1",
+              "prompt": "자전거 타기",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "ride a bike"
+                },
+                {
+                  "id": "2",
+                  "label": "take pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "fly drones"
+                },
+                {
+                  "id": "4",
+                  "label": "make videos"
+                }
+              ],
+              "answer": "1"
+            },
+            {
+              "id": "L9-FREE TIME MATCH-2",
+              "prompt": "사진 찍기",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "ride a bike"
+                },
+                {
+                  "id": "2",
+                  "label": "take pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "fly drones"
+                },
+                {
+                  "id": "4",
+                  "label": "make videos"
+                }
+              ],
+              "answer": "2"
+            },
+            {
+              "id": "L9-FREE TIME MATCH-3",
+              "prompt": "드론 날리기",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "ride a bike"
+                },
+                {
+                  "id": "2",
+                  "label": "take pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "fly drones"
+                },
+                {
+                  "id": "4",
+                  "label": "make videos"
+                }
+              ],
+              "answer": "3"
+            },
+            {
+              "id": "L9-FREE TIME MATCH-4",
+              "prompt": "영상 만들기",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "ride a bike"
+                },
+                {
+                  "id": "2",
+                  "label": "take pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "fly drones"
+                },
+                {
+                  "id": "4",
+                  "label": "make videos"
+                }
+              ],
+              "answer": "4"
+            }
+          ],
+          "instructions": "활동 설명과 맞는 영어 표현을 고르세요."
+        },
+        {
+          "name": "여가 활동 대화",
+          "code": "FREE TIME DIALOGUE",
+          "questions": [
+            {
+              "id": "L9-FREE TIME DIALOGUE-1",
+              "prompt": "What do you do in your free time?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I ride a bike."
+                },
+                {
+                  "id": "2",
+                  "label": "I take pictures."
+                },
+                {
+                  "id": "3",
+                  "label": "I fly drones."
+                }
+              ],
+              "answer": "1",
+              "cue": "활동 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "여가 활동",
+                  "value": "자전거 타기",
+                  "icon": "bike"
+                }
+              ]
+            },
+            {
+              "id": "L9-FREE TIME DIALOGUE-2",
+              "prompt": "What do you do in your free time?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I take pictures."
+                },
+                {
+                  "id": "2",
+                  "label": "I fly drones."
+                },
+                {
+                  "id": "3",
+                  "label": "I make videos."
+                }
+              ],
+              "answer": "1",
+              "cue": "활동 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "여가 활동",
+                  "value": "사진 찍기",
+                  "icon": "camera"
+                }
+              ]
+            },
+            {
+              "id": "L9-FREE TIME DIALOGUE-3",
+              "prompt": "What do you do in your free time?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I fly drones."
+                },
+                {
+                  "id": "2",
+                  "label": "I make videos."
+                },
+                {
+                  "id": "3",
+                  "label": "I ride a bike."
+                }
+              ],
+              "answer": "1",
+              "cue": "활동 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "여가 활동",
+                  "value": "드론 날리기",
+                  "icon": "drone"
+                }
+              ]
+            },
+            {
+              "id": "L9-FREE TIME DIALOGUE-4",
+              "prompt": "What do you do in your free time?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I make videos."
+                },
+                {
+                  "id": "2",
+                  "label": "I ride a bike."
+                },
+                {
+                  "id": "3",
+                  "label": "I take pictures."
+                }
+              ],
+              "answer": "1",
+              "cue": "활동 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "여가 활동",
+                  "value": "영상 만들기",
+                  "icon": "video"
+                }
+              ]
+            }
+          ],
+          "instructions": "기록에 있는 여가 활동을 영어로 답하세요."
+        },
+        {
+          "name": "제안 수락",
+          "code": "SUGGESTION",
+          "questions": [
+            {
+              "id": "L9-SUGGESTION-1",
+              "prompt": "Let's go hiking.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sounds great."
+                },
+                {
+                  "id": "2",
+                  "label": "It's Kylo's."
+                },
+                {
+                  "id": "3",
+                  "label": "There is a bed."
+                }
+              ],
+              "answer": "1",
+              "cue": "제안을 받아들이는 대답은?"
+            },
+            {
+              "id": "L9-SUGGESTION-2",
+              "prompt": "Let's go camping.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sounds great."
+                },
+                {
+                  "id": "2",
+                  "label": "It's Kylo's."
+                },
+                {
+                  "id": "3",
+                  "label": "There is a bed."
+                }
+              ],
+              "answer": "1",
+              "cue": "제안을 받아들이는 대답은?"
+            },
+            {
+              "id": "L9-SUGGESTION-3",
+              "prompt": "Let's go fishing.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sounds great."
+                },
+                {
+                  "id": "2",
+                  "label": "It's Kylo's."
+                },
+                {
+                  "id": "3",
+                  "label": "There is a bed."
+                }
+              ],
+              "answer": "1",
+              "cue": "제안을 받아들이는 대답은?"
+            },
+            {
+              "id": "L9-SUGGESTION-4",
+              "prompt": "Let's take a walk.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Sounds great."
+                },
+                {
+                  "id": "2",
+                  "label": "It's Kylo's."
+                },
+                {
+                  "id": "3",
+                  "label": "There is a bed."
+                }
+              ],
+              "answer": "1",
+              "cue": "제안을 받아들이는 대답은?"
+            }
+          ],
+          "instructions": "함께 하자는 제안을 받아들이는 응답을 고르세요."
+        },
+        {
+          "name": "친구들의 여가 활동",
+          "code": "ACTIVITY DATA",
+          "questions": [
+            {
+              "id": "L9-ACTIVITY DATA-1",
+              "prompt": "What is Inho's hobby?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "ride a bike"
+                },
+                {
+                  "id": "2",
+                  "label": "take pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "fly drones"
+                },
+                {
+                  "id": "4",
+                  "label": "make videos"
+                }
+              ],
+              "answer": "1",
+              "cue": "해당 이름의 카드를 보세요.",
+              "clue_cards": [
+                {
+                  "label": "Inho",
+                  "icon": "bike"
+                },
+                {
+                  "label": "Sally",
+                  "icon": "camera"
+                },
+                {
+                  "label": "Eddy",
+                  "icon": "drone"
+                },
+                {
+                  "label": "Kylo",
+                  "icon": "video"
+                }
+              ],
+              "focus": "Inho"
+            },
+            {
+              "id": "L9-ACTIVITY DATA-2",
+              "prompt": "What is Sally's hobby?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "ride a bike"
+                },
+                {
+                  "id": "2",
+                  "label": "take pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "fly drones"
+                },
+                {
+                  "id": "4",
+                  "label": "make videos"
+                }
+              ],
+              "answer": "2",
+              "cue": "해당 이름의 카드를 보세요.",
+              "clue_cards": [
+                {
+                  "label": "Inho",
+                  "icon": "bike"
+                },
+                {
+                  "label": "Sally",
+                  "icon": "camera"
+                },
+                {
+                  "label": "Eddy",
+                  "icon": "drone"
+                },
+                {
+                  "label": "Kylo",
+                  "icon": "video"
+                }
+              ],
+              "focus": "Sally"
+            },
+            {
+              "id": "L9-ACTIVITY DATA-3",
+              "prompt": "What is Eddy's hobby?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "ride a bike"
+                },
+                {
+                  "id": "2",
+                  "label": "take pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "fly drones"
+                },
+                {
+                  "id": "4",
+                  "label": "make videos"
+                }
+              ],
+              "answer": "3",
+              "cue": "해당 이름의 카드를 보세요.",
+              "clue_cards": [
+                {
+                  "label": "Inho",
+                  "icon": "bike"
+                },
+                {
+                  "label": "Sally",
+                  "icon": "camera"
+                },
+                {
+                  "label": "Eddy",
+                  "icon": "drone"
+                },
+                {
+                  "label": "Kylo",
+                  "icon": "video"
+                }
+              ],
+              "focus": "Eddy"
+            },
+            {
+              "id": "L9-ACTIVITY DATA-4",
+              "prompt": "What is Kylo's hobby?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "ride a bike"
+                },
+                {
+                  "id": "2",
+                  "label": "take pictures"
+                },
+                {
+                  "id": "3",
+                  "label": "fly drones"
+                },
+                {
+                  "id": "4",
+                  "label": "make videos"
+                }
+              ],
+              "answer": "4",
+              "cue": "해당 이름의 카드를 보세요.",
+              "clue_cards": [
+                {
+                  "label": "Inho",
+                  "icon": "bike"
+                },
+                {
+                  "label": "Sally",
+                  "icon": "camera"
+                },
+                {
+                  "label": "Eddy",
+                  "icon": "drone"
+                },
+                {
+                  "label": "Kylo",
+                  "icon": "video"
+                }
+              ],
+              "focus": "Kylo"
+            }
+          ],
+          "instructions": "활동 카드를 보고 질문의 친구를 찾으세요."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "What's Wrong?",
+      "missions": [
+        {
+          "name": "어디가 아픈가요?",
+          "code": "MEDICAL SCAN",
+          "questions": [
+            {
+              "id": "L10-MEDICAL SCAN-1",
+              "prompt": "머리가 아파요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "headache"
+                },
+                {
+                  "id": "2",
+                  "label": "stomachache"
+                },
+                {
+                  "id": "3",
+                  "label": "toothache"
+                },
+                {
+                  "id": "4",
+                  "label": "runny nose"
+                }
+              ],
+              "answer": "1",
+              "cue": "증상과 같은 영어를 고르세요.",
+              "icon": "headache"
+            },
+            {
+              "id": "L10-MEDICAL SCAN-2",
+              "prompt": "배가 아파요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "headache"
+                },
+                {
+                  "id": "2",
+                  "label": "stomachache"
+                },
+                {
+                  "id": "3",
+                  "label": "toothache"
+                },
+                {
+                  "id": "4",
+                  "label": "runny nose"
+                }
+              ],
+              "answer": "2",
+              "cue": "증상과 같은 영어를 고르세요.",
+              "icon": "stomachache"
+            },
+            {
+              "id": "L10-MEDICAL SCAN-3",
+              "prompt": "이가 아파요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "headache"
+                },
+                {
+                  "id": "2",
+                  "label": "stomachache"
+                },
+                {
+                  "id": "3",
+                  "label": "toothache"
+                },
+                {
+                  "id": "4",
+                  "label": "runny nose"
+                }
+              ],
+              "answer": "3",
+              "cue": "증상과 같은 영어를 고르세요.",
+              "icon": "toothache"
+            },
+            {
+              "id": "L10-MEDICAL SCAN-4",
+              "prompt": "콧물이 나요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "headache"
+                },
+                {
+                  "id": "2",
+                  "label": "stomachache"
+                },
+                {
+                  "id": "3",
+                  "label": "toothache"
+                },
+                {
+                  "id": "4",
+                  "label": "runny nose"
+                }
+              ],
+              "answer": "4",
+              "cue": "증상과 같은 영어를 고르세요.",
+              "icon": "runny_nose"
+            }
+          ],
+          "instructions": "친구가 말한 증상에 맞는 영어를 고르세요."
+        },
+        {
+          "name": "아픈 곳 말하기",
+          "code": "PATIENT DIALOGUE",
+          "questions": [
+            {
+              "id": "L10-PATIENT DIALOGUE-1",
+              "prompt": "What's wrong?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I have a headache."
+                },
+                {
+                  "id": "2",
+                  "label": "I have a stomachache."
+                },
+                {
+                  "id": "3",
+                  "label": "I have a toothache."
+                }
+              ],
+              "answer": "1",
+              "cue": "증상 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "내 증상",
+                  "value": "머리가 아파요",
+                  "icon": "headache"
+                }
+              ]
+            },
+            {
+              "id": "L10-PATIENT DIALOGUE-2",
+              "prompt": "What's wrong?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I have a stomachache."
+                },
+                {
+                  "id": "2",
+                  "label": "I have a toothache."
+                },
+                {
+                  "id": "3",
+                  "label": "I have a runny nose."
+                }
+              ],
+              "answer": "1",
+              "cue": "증상 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "내 증상",
+                  "value": "배가 아파요",
+                  "icon": "stomachache"
+                }
+              ]
+            },
+            {
+              "id": "L10-PATIENT DIALOGUE-3",
+              "prompt": "What's wrong?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I have a toothache."
+                },
+                {
+                  "id": "2",
+                  "label": "I have a runny nose."
+                },
+                {
+                  "id": "3",
+                  "label": "I have a headache."
+                }
+              ],
+              "answer": "1",
+              "cue": "증상 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "내 증상",
+                  "value": "이가 아파요",
+                  "icon": "toothache"
+                }
+              ]
+            },
+            {
+              "id": "L10-PATIENT DIALOGUE-4",
+              "prompt": "What's wrong?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I have a runny nose."
+                },
+                {
+                  "id": "2",
+                  "label": "I have a headache."
+                },
+                {
+                  "id": "3",
+                  "label": "I have a stomachache."
+                }
+              ],
+              "answer": "1",
+              "cue": "증상 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "내 증상",
+                  "value": "콧물이 나요",
+                  "icon": "runny_nose"
+                }
+              ]
+            }
+          ],
+          "instructions": "증상 카드를 보고 친구의 질문에 답하세요."
+        },
+        {
+          "name": "알맞은 조언",
+          "code": "ADVICE",
+          "questions": [
+            {
+              "id": "L10-ADVICE-1",
+              "prompt": "잠이 부족해요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Get some sleep."
+                },
+                {
+                  "id": "2",
+                  "label": "Play soccer."
+                },
+                {
+                  "id": "3",
+                  "label": "Eat more candy."
+                }
+              ],
+              "answer": "1",
+              "cue": "알맞은 조언을 고르세요."
+            },
+            {
+              "id": "L10-ADVICE-2",
+              "prompt": "목이 건조해요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Drink some warm water."
+                },
+                {
+                  "id": "2",
+                  "label": "Eat more candy."
+                },
+                {
+                  "id": "3",
+                  "label": "Play soccer."
+                }
+              ],
+              "answer": "1",
+              "cue": "알맞은 조언을 고르세요."
+            },
+            {
+              "id": "L10-ADVICE-3",
+              "prompt": "통증이 계속돼요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Go and see a doctor."
+                },
+                {
+                  "id": "2",
+                  "label": "Play soccer."
+                },
+                {
+                  "id": "3",
+                  "label": "Eat more candy."
+                }
+              ],
+              "answer": "1",
+              "cue": "알맞은 조언을 고르세요."
+            },
+            {
+              "id": "L10-ADVICE-4",
+              "prompt": "피곤해요.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "Get some sleep."
+                },
+                {
+                  "id": "2",
+                  "label": "Play soccer."
+                },
+                {
+                  "id": "3",
+                  "label": "Eat more candy."
+                }
+              ],
+              "answer": "1",
+              "cue": "알맞은 조언을 고르세요."
+            }
+          ],
+          "instructions": "상황에 맞는 영어 조언을 고르세요."
+        },
+        {
+          "name": "친구에게 조언하기",
+          "code": "AI DOCTOR",
+          "questions": [
+            {
+              "id": "L10-AI DOCTOR-1",
+              "prompt": "머리가 아파요.",
+              "type": "staged_choice",
+              "stages": [
+                {
+                  "id": "1",
+                  "prompt": "친구의 증상을 고르세요.",
+                  "options": [
+                    {
+                      "id": "1",
+                      "label": "headache"
+                    },
+                    {
+                      "id": "2",
+                      "label": "stomachache"
+                    },
+                    {
+                      "id": "3",
+                      "label": "toothache"
+                    },
+                    {
+                      "id": "4",
+                      "label": "runny nose"
+                    }
+                  ],
+                  "answer": "1"
+                },
+                {
+                  "id": "2",
+                  "prompt": "아픈 곳이 계속 불편해요. 뭐라고 말할까요?",
+                  "options": [
+                    {
+                      "id": "1",
+                      "label": "Go and see a doctor."
+                    },
+                    {
+                      "id": "2",
+                      "label": "Eat more candy."
+                    },
+                    {
+                      "id": "3",
+                      "label": "Play soccer."
+                    }
+                  ],
+                  "answer": "1"
+                }
+              ],
+              "icon": "headache"
+            },
+            {
+              "id": "L10-AI DOCTOR-2",
+              "prompt": "배가 아파요.",
+              "type": "staged_choice",
+              "stages": [
+                {
+                  "id": "1",
+                  "prompt": "친구의 증상을 고르세요.",
+                  "options": [
+                    {
+                      "id": "1",
+                      "label": "headache"
+                    },
+                    {
+                      "id": "2",
+                      "label": "stomachache"
+                    },
+                    {
+                      "id": "3",
+                      "label": "toothache"
+                    },
+                    {
+                      "id": "4",
+                      "label": "runny nose"
+                    }
+                  ],
+                  "answer": "2"
+                },
+                {
+                  "id": "2",
+                  "prompt": "아픈 곳이 계속 불편해요. 뭐라고 말할까요?",
+                  "options": [
+                    {
+                      "id": "1",
+                      "label": "Go and see a doctor."
+                    },
+                    {
+                      "id": "2",
+                      "label": "Eat more candy."
+                    },
+                    {
+                      "id": "3",
+                      "label": "Play soccer."
+                    }
+                  ],
+                  "answer": "1"
+                }
+              ],
+              "icon": "stomachache"
+            },
+            {
+              "id": "L10-AI DOCTOR-3",
+              "prompt": "이가 아파요.",
+              "type": "staged_choice",
+              "stages": [
+                {
+                  "id": "1",
+                  "prompt": "친구의 증상을 고르세요.",
+                  "options": [
+                    {
+                      "id": "1",
+                      "label": "headache"
+                    },
+                    {
+                      "id": "2",
+                      "label": "stomachache"
+                    },
+                    {
+                      "id": "3",
+                      "label": "toothache"
+                    },
+                    {
+                      "id": "4",
+                      "label": "runny nose"
+                    }
+                  ],
+                  "answer": "3"
+                },
+                {
+                  "id": "2",
+                  "prompt": "아픈 곳이 계속 불편해요. 뭐라고 말할까요?",
+                  "options": [
+                    {
+                      "id": "1",
+                      "label": "Go and see a doctor."
+                    },
+                    {
+                      "id": "2",
+                      "label": "Eat more candy."
+                    },
+                    {
+                      "id": "3",
+                      "label": "Play soccer."
+                    }
+                  ],
+                  "answer": "1"
+                }
+              ],
+              "icon": "toothache"
+            },
+            {
+              "id": "L10-AI DOCTOR-4",
+              "prompt": "콧물이 나요.",
+              "type": "staged_choice",
+              "stages": [
+                {
+                  "id": "1",
+                  "prompt": "친구의 증상을 고르세요.",
+                  "options": [
+                    {
+                      "id": "1",
+                      "label": "headache"
+                    },
+                    {
+                      "id": "2",
+                      "label": "stomachache"
+                    },
+                    {
+                      "id": "3",
+                      "label": "toothache"
+                    },
+                    {
+                      "id": "4",
+                      "label": "runny nose"
+                    }
+                  ],
+                  "answer": "4"
+                },
+                {
+                  "id": "2",
+                  "prompt": "아픈 곳이 계속 불편해요. 뭐라고 말할까요?",
+                  "options": [
+                    {
+                      "id": "1",
+                      "label": "Go and see a doctor."
+                    },
+                    {
+                      "id": "2",
+                      "label": "Eat more candy."
+                    },
+                    {
+                      "id": "3",
+                      "label": "Play soccer."
+                    }
+                  ],
+                  "answer": "1"
+                }
+              ],
+              "icon": "runny_nose"
+            }
+          ],
+          "instructions": "친구의 증상을 고른 뒤 알맞은 조언을 고르세요."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Where Is the Library?",
+      "missions": [
+        {
+          "name": "경로 입력",
+          "code": "NAVIGATION",
+          "questions": [
+            {
+              "id": "L11-NAVIGATION-1",
+              "prompt": "Go straight one block and turn left.",
+              "support_text": "5×5 교차점 지도. 출발은 아래 중앙(3열 5행), 바라보는 방향은 위쪽. 교차점 사이 한 칸이 1 block입니다. ↑ 한 블록 전진 ｜ ← 제자리에서 왼쪽으로 돌기 ｜ → 제자리에서 오른쪽으로 돌기",
+              "type": "route",
+              "answer": [
+                "forward",
+                "turn_left"
+              ]
+            },
+            {
+              "id": "L11-NAVIGATION-2",
+              "prompt": "Go straight two blocks and turn right.",
+              "support_text": "5×5 교차점 지도. 출발은 아래 중앙(3열 5행), 바라보는 방향은 위쪽. 교차점 사이 한 칸이 1 block입니다. ↑ 한 블록 전진 ｜ ← 제자리에서 왼쪽으로 돌기 ｜ → 제자리에서 오른쪽으로 돌기",
+              "type": "route",
+              "answer": [
+                "forward",
+                "forward",
+                "turn_right"
+              ]
+            },
+            {
+              "id": "L11-NAVIGATION-3",
+              "prompt": "Go straight three blocks and turn left.",
+              "support_text": "5×5 교차점 지도. 출발은 아래 중앙(3열 5행), 바라보는 방향은 위쪽. 교차점 사이 한 칸이 1 block입니다. ↑ 한 블록 전진 ｜ ← 제자리에서 왼쪽으로 돌기 ｜ → 제자리에서 오른쪽으로 돌기",
+              "type": "route",
+              "answer": [
+                "forward",
+                "forward",
+                "forward",
+                "turn_left"
+              ]
+            },
+            {
+              "id": "L11-NAVIGATION-4",
+              "prompt": "Go straight one block and turn right.",
+              "support_text": "5×5 교차점 지도. 출발은 아래 중앙(3열 5행), 바라보는 방향은 위쪽. 교차점 사이 한 칸이 1 block입니다. ↑ 한 블록 전진 ｜ ← 제자리에서 왼쪽으로 돌기 ｜ → 제자리에서 오른쪽으로 돌기",
+              "type": "route",
+              "answer": [
+                "forward",
+                "turn_right"
+              ]
+            }
+          ],
+          "instructions": "출발점에서 위쪽을 바라보고 시작해요. 영어 지시문의 이동과 회전을 화살표 순서로 답하세요."
+        },
+        {
+          "name": "왼쪽과 오른쪽",
+          "code": "LEFT / RIGHT CONTROL",
+          "questions": [
+            {
+              "id": "L11-LEFT / RIGHT CONTROL-1",
+              "prompt": "turn left",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "←"
+                },
+                {
+                  "id": "2",
+                  "label": "→"
+                },
+                {
+                  "id": "3",
+                  "label": "↑"
+                }
+              ],
+              "answer": "1",
+              "cue": "영어 지시와 맞는 화살표를 고르세요."
+            },
+            {
+              "id": "L11-LEFT / RIGHT CONTROL-2",
+              "prompt": "turn right",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "←"
+                },
+                {
+                  "id": "2",
+                  "label": "→"
+                },
+                {
+                  "id": "3",
+                  "label": "↑"
+                }
+              ],
+              "answer": "2",
+              "cue": "영어 지시와 맞는 화살표를 고르세요."
+            },
+            {
+              "id": "L11-LEFT / RIGHT CONTROL-3",
+              "prompt": "go straight",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "←"
+                },
+                {
+                  "id": "2",
+                  "label": "→"
+                },
+                {
+                  "id": "3",
+                  "label": "↑"
+                }
+              ],
+              "answer": "3",
+              "cue": "영어 지시와 맞는 화살표를 고르세요."
+            },
+            {
+              "id": "L11-LEFT / RIGHT CONTROL-4",
+              "prompt": "turn left, then go straight",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "← ↑"
+                },
+                {
+                  "id": "2",
+                  "label": "→ ↑"
+                },
+                {
+                  "id": "3",
+                  "label": "↑ →"
+                }
+              ],
+              "answer": "1",
+              "cue": "영어 지시와 맞는 화살표를 고르세요."
+            }
+          ],
+          "instructions": "영어 지시와 맞는 화살표를 고르세요."
+        },
+        {
+          "name": "건물 위치 설명",
+          "code": "LOCATION",
+          "questions": [
+            {
+              "id": "L11-LOCATION-1",
+              "prompt": "Where is the library?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "It's next to the bank."
+                },
+                {
+                  "id": "2",
+                  "label": "It's across from the bank."
+                },
+                {
+                  "id": "3",
+                  "label": "It's next to the market."
+                }
+              ],
+              "answer": "1",
+              "cue": "지도에서 위치를 확인하세요.",
+              "map": {
+                "kind": "neighbors",
+                "left": "bank",
+                "right": "library",
+                "localized_labels": true
+              }
+            },
+            {
+              "id": "L11-LOCATION-2",
+              "prompt": "Where is the museum?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "It's next to the library."
+                },
+                {
+                  "id": "2",
+                  "label": "It's across from the library."
+                },
+                {
+                  "id": "3",
+                  "label": "It's next to the park."
+                }
+              ],
+              "answer": "1",
+              "cue": "지도에서 위치를 확인하세요.",
+              "map": {
+                "kind": "neighbors",
+                "left": "library",
+                "right": "museum",
+                "localized_labels": true
+              }
+            },
+            {
+              "id": "L11-LOCATION-3",
+              "prompt": "Where is the market?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "It's next to the museum."
+                },
+                {
+                  "id": "2",
+                  "label": "It's across from the museum."
+                },
+                {
+                  "id": "3",
+                  "label": "It's next to the library."
+                }
+              ],
+              "answer": "1",
+              "cue": "지도에서 위치를 확인하세요.",
+              "map": {
+                "kind": "neighbors",
+                "left": "museum",
+                "right": "market",
+                "localized_labels": true
+              }
+            },
+            {
+              "id": "L11-LOCATION-4",
+              "prompt": "Where is the park?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "It's next to the market."
+                },
+                {
+                  "id": "2",
+                  "label": "It's across from the market."
+                },
+                {
+                  "id": "3",
+                  "label": "It's next to the museum."
+                }
+              ],
+              "answer": "1",
+              "cue": "지도에서 위치를 확인하세요.",
+              "map": {
+                "kind": "neighbors",
+                "left": "market",
+                "right": "park",
+                "localized_labels": true
+              }
+            }
+          ],
+          "instructions": "거리 배치도를 보고 두 건물의 위치 관계를 고르세요."
+        },
+        {
+          "name": "목적지 찾기",
+          "code": "DESTINATION",
+          "questions": [
+            {
+              "id": "L11-DESTINATION-1",
+              "prompt": "Go straight one block and turn left.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "library"
+                },
+                {
+                  "id": "2",
+                  "label": "park"
+                },
+                {
+                  "id": "3",
+                  "label": "flower shop"
+                }
+              ],
+              "answer": "1",
+              "cue": "어디에 도착할까요?",
+              "map": {
+                "kind": "corner",
+                "left": "library",
+                "right": "park",
+                "localized_labels": true
+              }
+            },
+            {
+              "id": "L11-DESTINATION-2",
+              "prompt": "Go straight one block and turn right.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "bank"
+                },
+                {
+                  "id": "2",
+                  "label": "park"
+                },
+                {
+                  "id": "3",
+                  "label": "flower shop"
+                }
+              ],
+              "answer": "1",
+              "cue": "어디에 도착할까요?",
+              "map": {
+                "kind": "corner",
+                "left": "park",
+                "right": "bank",
+                "localized_labels": true
+              }
+            },
+            {
+              "id": "L11-DESTINATION-3",
+              "prompt": "Go straight one block and turn left.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "market"
+                },
+                {
+                  "id": "2",
+                  "label": "park"
+                },
+                {
+                  "id": "3",
+                  "label": "flower shop"
+                }
+              ],
+              "answer": "1",
+              "cue": "어디에 도착할까요?",
+              "map": {
+                "kind": "corner",
+                "left": "market",
+                "right": "park",
+                "localized_labels": true
+              }
+            },
+            {
+              "id": "L11-DESTINATION-4",
+              "prompt": "Go straight one block and turn right.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "museum"
+                },
+                {
+                  "id": "2",
+                  "label": "park"
+                },
+                {
+                  "id": "3",
+                  "label": "flower shop"
+                }
+              ],
+              "answer": "1",
+              "cue": "어디에 도착할까요?",
+              "map": {
+                "kind": "corner",
+                "left": "park",
+                "right": "museum",
+                "localized_labels": true
+              }
+            }
+          ],
+          "instructions": "출발 방향과 교차로에서의 회전을 보고 목적지 건물을 고르세요."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "What Will You Do This Winter?",
+      "missions": [
+        {
+          "name": "겨울 계획 연결",
+          "code": "FUTURE PLAN",
+          "questions": [
+            {
+              "id": "L12-FUTURE PLAN-1",
+              "prompt": "스키 타기",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'll go skiing."
+                },
+                {
+                  "id": "2",
+                  "label": "I'll visit my cousins."
+                },
+                {
+                  "id": "3",
+                  "label": "I'll study math."
+                },
+                {
+                  "id": "4",
+                  "label": "I'll go to winter camp."
+                }
+              ],
+              "answer": "1"
+            },
+            {
+              "id": "L12-FUTURE PLAN-2",
+              "prompt": "사촌 방문",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'll go skiing."
+                },
+                {
+                  "id": "2",
+                  "label": "I'll visit my cousins."
+                },
+                {
+                  "id": "3",
+                  "label": "I'll study math."
+                },
+                {
+                  "id": "4",
+                  "label": "I'll go to winter camp."
+                }
+              ],
+              "answer": "2"
+            },
+            {
+              "id": "L12-FUTURE PLAN-3",
+              "prompt": "수학 공부",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'll go skiing."
+                },
+                {
+                  "id": "2",
+                  "label": "I'll visit my cousins."
+                },
+                {
+                  "id": "3",
+                  "label": "I'll study math."
+                },
+                {
+                  "id": "4",
+                  "label": "I'll go to winter camp."
+                }
+              ],
+              "answer": "3"
+            },
+            {
+              "id": "L12-FUTURE PLAN-4",
+              "prompt": "겨울 캠프 가기",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'll go skiing."
+                },
+                {
+                  "id": "2",
+                  "label": "I'll visit my cousins."
+                },
+                {
+                  "id": "3",
+                  "label": "I'll study math."
+                },
+                {
+                  "id": "4",
+                  "label": "I'll go to winter camp."
+                }
+              ],
+              "answer": "4"
+            }
+          ],
+          "instructions": "계획에 알맞은 영어 표현을 고르세요."
+        },
+        {
+          "name": "미래 계획 문장 완성",
+          "code": "FUTURE SENTENCE",
+          "questions": [
+            {
+              "id": "L12-FUTURE SENTENCE-1",
+              "prompt": "I ___ visit my cousins.\n뜻: 사촌들을 방문할 거예요. (w로 시작하는 미래 표현)",
+              "type": "text",
+              "match_case": false,
+              "answer": "will"
+            },
+            {
+              "id": "L12-FUTURE SENTENCE-2",
+              "prompt": "I'll ___ skiing.\n뜻: 스키를 타러 갈 거예요.",
+              "type": "text",
+              "match_case": false,
+              "answer": "go"
+            },
+            {
+              "id": "L12-FUTURE SENTENCE-3",
+              "prompt": "I'll ___ math.\n뜻: 수학을 공부할 거예요.",
+              "type": "text",
+              "match_case": false,
+              "answer": "study"
+            },
+            {
+              "id": "L12-FUTURE SENTENCE-4",
+              "prompt": "I'll ___ Spanish.\n뜻: 스페인어를 배울 거예요. (l로 시작)",
+              "type": "text",
+              "match_case": false,
+              "answer": "learn"
+            }
+          ],
+          "instructions": "빈칸에 알맞은 영어 단어를 쓰세요."
+        },
+        {
+          "name": "겨울 계획 대화",
+          "code": "PLAN DIALOGUE",
+          "questions": [
+            {
+              "id": "L12-PLAN DIALOGUE-1",
+              "prompt": "What will you do this winter?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'll go skiing."
+                },
+                {
+                  "id": "2",
+                  "label": "I'll visit my cousins."
+                },
+                {
+                  "id": "3",
+                  "label": "I'll study math."
+                }
+              ],
+              "answer": "1",
+              "cue": "겨울 계획 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "겨울 계획",
+                  "value": "스키 타기",
+                  "icon": "ski"
+                }
+              ]
+            },
+            {
+              "id": "L12-PLAN DIALOGUE-2",
+              "prompt": "What will you do this winter?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'll visit my cousins."
+                },
+                {
+                  "id": "2",
+                  "label": "I'll study math."
+                },
+                {
+                  "id": "3",
+                  "label": "I'll go to winter camp."
+                }
+              ],
+              "answer": "1",
+              "cue": "겨울 계획 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "겨울 계획",
+                  "value": "사촌 방문",
+                  "icon": "visit"
+                }
+              ]
+            },
+            {
+              "id": "L12-PLAN DIALOGUE-3",
+              "prompt": "What will you do this winter?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'll study math."
+                },
+                {
+                  "id": "2",
+                  "label": "I'll go to winter camp."
+                },
+                {
+                  "id": "3",
+                  "label": "I'll go skiing."
+                }
+              ],
+              "answer": "1",
+              "cue": "겨울 계획 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "겨울 계획",
+                  "value": "수학 공부",
+                  "icon": "math"
+                }
+              ]
+            },
+            {
+              "id": "L12-PLAN DIALOGUE-4",
+              "prompt": "What will you do this winter?",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I'll go to winter camp."
+                },
+                {
+                  "id": "2",
+                  "label": "I'll go skiing."
+                },
+                {
+                  "id": "3",
+                  "label": "I'll visit my cousins."
+                }
+              ],
+              "answer": "1",
+              "cue": "겨울 계획 카드를 보고 답하세요.",
+              "clue_cards": [
+                {
+                  "label": "겨울 계획",
+                  "value": "겨울 캠프 가기",
+                  "icon": "camp"
+                }
+              ]
+            }
+          ],
+          "instructions": "기록과 일치하는 겨울 계획을 고르세요."
+        },
+        {
+          "name": "기대 표현",
+          "code": "EXPECTATION",
+          "questions": [
+            {
+              "id": "L12-EXPECTATION-1",
+              "prompt": "I'll go skiing.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I can't wait."
+                },
+                {
+                  "id": "2",
+                  "label": "It's salty."
+                },
+                {
+                  "id": "3",
+                  "label": "Go straight."
+                }
+              ],
+              "answer": "1",
+              "cue": "기대하는 마음을 표현하세요."
+            },
+            {
+              "id": "L12-EXPECTATION-2",
+              "prompt": "I'll visit my cousins.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I can't wait."
+                },
+                {
+                  "id": "2",
+                  "label": "It's salty."
+                },
+                {
+                  "id": "3",
+                  "label": "Go straight."
+                }
+              ],
+              "answer": "1",
+              "cue": "기대하는 마음을 표현하세요."
+            },
+            {
+              "id": "L12-EXPECTATION-3",
+              "prompt": "I'll study math.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I can't wait."
+                },
+                {
+                  "id": "2",
+                  "label": "It's salty."
+                },
+                {
+                  "id": "3",
+                  "label": "Go straight."
+                }
+              ],
+              "answer": "1",
+              "cue": "기대하는 마음을 표현하세요."
+            },
+            {
+              "id": "L12-EXPECTATION-4",
+              "prompt": "I'll go to winter camp.",
+              "type": "choice",
+              "options": [
+                {
+                  "id": "1",
+                  "label": "I can't wait."
+                },
+                {
+                  "id": "2",
+                  "label": "It's salty."
+                },
+                {
+                  "id": "3",
+                  "label": "Go straight."
+                }
+              ],
+              "answer": "1",
+              "cue": "기대하는 마음을 표현하세요."
+            }
+          ],
+          "instructions": "계획을 기대하는 응답을 고르세요."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "name": "날씨와 계절",
+      "questions": [
+        {
+          "id": "P1-1",
+          "prompt": "It is sunny.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "맑음",
+              "icon": "sun"
+            },
+            {
+              "id": "2",
+              "label": "비",
+              "icon": "rain"
+            },
+            {
+              "id": "3",
+              "label": "눈",
+              "icon": "snow"
+            }
+          ],
+          "answer": "1",
+          "cue": "오늘 날씨는 어떤가요?"
+        },
+        {
+          "id": "P1-2",
+          "prompt": "It is cold, and it comes after fall.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "summer"
+            },
+            {
+              "id": "2",
+              "label": "winter"
+            },
+            {
+              "id": "3",
+              "label": "spring"
+            }
+          ],
+          "answer": "2",
+          "cue": "어떤 계절인가요?"
+        },
+        {
+          "id": "P1-3",
+          "prompt": "The plant is very dry.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "bread"
+            },
+            {
+              "id": "2",
+              "label": "milk"
+            },
+            {
+              "id": "3",
+              "label": "water"
+            }
+          ],
+          "answer": "3",
+          "cue": "식물에 무엇을 주면 좋을까요?"
+        },
+        {
+          "id": "P1-4",
+          "prompt": "It is hot in summer.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "추워요"
+            },
+            {
+              "id": "2",
+              "label": "더워요"
+            },
+            {
+              "id": "3",
+              "label": "눈이 와요"
+            }
+          ],
+          "answer": "2",
+          "cue": "여름은 어떤가요?"
+        },
+        {
+          "id": "P1-5",
+          "prompt": "It is raining.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "umbrella"
+            },
+            {
+              "id": "2",
+              "label": "sunglasses"
+            },
+            {
+              "id": "3",
+              "label": "gloves"
+            }
+          ],
+          "answer": "1",
+          "cue": "어떤 물건이 필요한가요?"
+        },
+        {
+          "id": "P1-6",
+          "prompt": "It is warm in spring.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "아주 추움"
+            },
+            {
+              "id": "2",
+              "label": "따뜻함"
+            },
+            {
+              "id": "3",
+              "label": "아주 더움"
+            }
+          ],
+          "answer": "2",
+          "cue": "봄에는 날씨가 어떤가요?"
+        }
+      ]
+    },
+    {
+      "name": "하루 일과",
+      "questions": [
+        {
+          "id": "P2-1",
+          "prompt": "I get up at seven.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "6:00"
+            },
+            {
+              "id": "2",
+              "label": "7:00"
+            },
+            {
+              "id": "3",
+              "label": "8:00"
+            }
+          ],
+          "answer": "2",
+          "cue": "몇 시에 일어나나요?"
+        },
+        {
+          "id": "P2-2",
+          "prompt": "I eat breakfast in the morning.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "아침"
+            },
+            {
+              "id": "2",
+              "label": "점심"
+            },
+            {
+              "id": "3",
+              "label": "저녁"
+            }
+          ],
+          "answer": "1",
+          "cue": "언제인가요?"
+        },
+        {
+          "id": "P2-3",
+          "prompt": "What time is it?\n9:00",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "It's six."
+            },
+            {
+              "id": "2",
+              "label": "It's eight."
+            },
+            {
+              "id": "3",
+              "label": "It's nine."
+            }
+          ],
+          "answer": "3"
+        },
+        {
+          "id": "P2-4",
+          "prompt": "I go to school at eight.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "잠자기"
+            },
+            {
+              "id": "2",
+              "label": "학교 가기"
+            },
+            {
+              "id": "3",
+              "label": "수영하기"
+            }
+          ],
+          "answer": "2",
+          "cue": "무엇을 하나요?"
+        },
+        {
+          "id": "P2-5",
+          "prompt": "What day comes after Monday?",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "Friday"
+            },
+            {
+              "id": "2",
+              "label": "Sunday"
+            },
+            {
+              "id": "3",
+              "label": "Tuesday"
+            }
+          ],
+          "answer": "3",
+          "cue": "알맞은 요일을 고르세요."
+        },
+        {
+          "id": "P2-6",
+          "prompt": "I go to bed at ten.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "10:00"
+            },
+            {
+              "id": "2",
+              "label": "7:00"
+            },
+            {
+              "id": "3",
+              "label": "9:00"
+            }
+          ],
+          "answer": "1",
+          "cue": "취침 시간은?"
+        }
+      ]
+    },
+    {
+      "name": "장소와 방향",
+      "questions": [
+        {
+          "id": "P3-1",
+          "prompt": "The bag is under the desk.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "책상 위"
+            },
+            {
+              "id": "2",
+              "label": "책상 아래"
+            },
+            {
+              "id": "3",
+              "label": "문 옆"
+            }
+          ],
+          "answer": "2",
+          "cue": "가방 위치는?"
+        },
+        {
+          "id": "P3-2",
+          "prompt": "Turn left.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "왼쪽"
+            },
+            {
+              "id": "2",
+              "label": "오른쪽"
+            },
+            {
+              "id": "3",
+              "label": "뒤쪽"
+            }
+          ],
+          "answer": "1",
+          "cue": "어느 쪽으로 돌까요?"
+        },
+        {
+          "id": "P3-3",
+          "prompt": "Go straight.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "멈추기"
+            },
+            {
+              "id": "2",
+              "label": "뒤로 가기"
+            },
+            {
+              "id": "3",
+              "label": "직진"
+            }
+          ],
+          "answer": "3",
+          "cue": "어떻게 가야 하나요?"
+        },
+        {
+          "id": "P3-4",
+          "prompt": "The library is next to the cafeteria.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "급식실 옆"
+            },
+            {
+              "id": "2",
+              "label": "급식실 안"
+            },
+            {
+              "id": "3",
+              "label": "급식실 아래"
+            }
+          ],
+          "answer": "1",
+          "cue": "도서관은 어디에 있나요?"
+        },
+        {
+          "id": "P3-5",
+          "prompt": "Turn right at the door.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "왼쪽"
+            },
+            {
+              "id": "2",
+              "label": "오른쪽"
+            },
+            {
+              "id": "3",
+              "label": "위쪽"
+            }
+          ],
+          "answer": "2",
+          "cue": "어느 방향인가요?"
+        },
+        {
+          "id": "P3-6",
+          "prompt": "The key is on the box.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "상자 아래"
+            },
+            {
+              "id": "2",
+              "label": "상자 안"
+            },
+            {
+              "id": "3",
+              "label": "상자 위"
+            }
+          ],
+          "answer": "3",
+          "cue": "열쇠가 어디에 있나요?"
+        }
+      ]
+    },
+    {
+      "name": "몸과 건강",
+      "questions": [
+        {
+          "id": "P4-1",
+          "prompt": "How are you?",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "I'm fine, thank you."
+            },
+            {
+              "id": "2",
+              "label": "It's a book."
+            },
+            {
+              "id": "3",
+              "label": "It is Monday."
+            }
+          ],
+          "answer": "1",
+          "cue": "알맞은 대답을 고르세요."
+        },
+        {
+          "id": "P4-2",
+          "prompt": "I have a headache.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "발"
+            },
+            {
+              "id": "2",
+              "label": "머리"
+            },
+            {
+              "id": "3",
+              "label": "팔"
+            }
+          ],
+          "answer": "2",
+          "cue": "어디가 아픈가요?"
+        },
+        {
+          "id": "P4-3",
+          "prompt": "Open your mouth.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "손"
+            },
+            {
+              "id": "2",
+              "label": "눈"
+            },
+            {
+              "id": "3",
+              "label": "입"
+            }
+          ],
+          "answer": "3",
+          "cue": "어디를 벌리나요?"
+        },
+        {
+          "id": "P4-4",
+          "prompt": "Wash your hands.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "손"
+            },
+            {
+              "id": "2",
+              "label": "머리"
+            },
+            {
+              "id": "3",
+              "label": "발"
+            }
+          ],
+          "answer": "1",
+          "cue": "무엇을 씻나요?"
+        },
+        {
+          "id": "P4-5",
+          "prompt": "I am tired.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "달리기"
+            },
+            {
+              "id": "2",
+              "label": "쉬기"
+            },
+            {
+              "id": "3",
+              "label": "점프하기"
+            }
+          ],
+          "answer": "2",
+          "cue": "필요한 행동은?"
+        },
+        {
+          "id": "P4-6",
+          "prompt": "Drink some water.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "주스"
+            },
+            {
+              "id": "2",
+              "label": "빵"
+            },
+            {
+              "id": "3",
+              "label": "물"
+            }
+          ],
+          "answer": "3",
+          "cue": "무엇을 마셔야 하나요?"
+        }
+      ]
+    },
+    {
+      "name": "식당에서",
+      "questions": [
+        {
+          "id": "P5-1",
+          "prompt": "I'd like some rice.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "밥"
+            },
+            {
+              "id": "2",
+              "label": "빵"
+            },
+            {
+              "id": "3",
+              "label": "우유"
+            }
+          ],
+          "answer": "1",
+          "cue": "무엇을 주문했나요?"
+        },
+        {
+          "id": "P5-2",
+          "prompt": "Do you like apples?",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "No, I don't."
+            },
+            {
+              "id": "2",
+              "label": "Yes, I do."
+            },
+            {
+              "id": "3",
+              "label": "It's red."
+            }
+          ],
+          "answer": "2",
+          "cue": "긍정으로 답해요."
+        },
+        {
+          "id": "P5-3",
+          "prompt": "Two sandwiches, please.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "1개"
+            },
+            {
+              "id": "2",
+              "label": "3개"
+            },
+            {
+              "id": "3",
+              "label": "2개"
+            }
+          ],
+          "answer": "3",
+          "cue": "샌드위치 수량은?"
+        },
+        {
+          "id": "P5-4",
+          "prompt": "I am hungry.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "배고픔"
+            },
+            {
+              "id": "2",
+              "label": "졸림"
+            },
+            {
+              "id": "3",
+              "label": "추움"
+            }
+          ],
+          "answer": "1",
+          "cue": "어떤 상태인가요?"
+        },
+        {
+          "id": "P5-5",
+          "prompt": "This soup is hot.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "차가움"
+            },
+            {
+              "id": "2",
+              "label": "뜨거움"
+            },
+            {
+              "id": "3",
+              "label": "달콤함"
+            }
+          ],
+          "answer": "2",
+          "cue": "수프는 어떤가요?"
+        },
+        {
+          "id": "P5-6",
+          "prompt": "May I have some milk?",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "물"
+            },
+            {
+              "id": "2",
+              "label": "주스"
+            },
+            {
+              "id": "3",
+              "label": "우유"
+            }
+          ],
+          "answer": "3",
+          "cue": "무엇을 건네나요?"
+        }
+      ]
+    },
+    {
+      "name": "교실 물건",
+      "questions": [
+        {
+          "id": "P6-1",
+          "prompt": "Put three books in the box.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "2권"
+            },
+            {
+              "id": "2",
+              "label": "3권"
+            },
+            {
+              "id": "3",
+              "label": "4권"
+            }
+          ],
+          "answer": "2",
+          "cue": "책 수량은?"
+        },
+        {
+          "id": "P6-2",
+          "prompt": "This is a red bag.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "빨간색"
+            },
+            {
+              "id": "2",
+              "label": "파란색"
+            },
+            {
+              "id": "3",
+              "label": "초록색"
+            }
+          ],
+          "answer": "1",
+          "cue": "가방은 무슨 색인가요?"
+        },
+        {
+          "id": "P6-3",
+          "prompt": "The pencils are for Tom.\nThe pens are for Ann.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "앤"
+            },
+            {
+              "id": "2",
+              "label": "수"
+            },
+            {
+              "id": "3",
+              "label": "톰"
+            }
+          ],
+          "answer": "3",
+          "cue": "누구에게 줄 연필인가요?"
+        },
+        {
+          "id": "P6-4",
+          "prompt": "We need five chairs.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "4개"
+            },
+            {
+              "id": "2",
+              "label": "5개"
+            },
+            {
+              "id": "3",
+              "label": "6개"
+            }
+          ],
+          "answer": "2",
+          "cue": "의자 수량은?"
+        },
+        {
+          "id": "P6-5",
+          "prompt": "Take the box to the classroom.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "교실"
+            },
+            {
+              "id": "2",
+              "label": "급식실"
+            },
+            {
+              "id": "3",
+              "label": "보건실"
+            }
+          ],
+          "answer": "1",
+          "cue": "상자를 어디로 가져갈까요?"
+        },
+        {
+          "id": "P6-6",
+          "prompt": "These shoes are big.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "작음"
+            },
+            {
+              "id": "2",
+              "label": "보통"
+            },
+            {
+              "id": "3",
+              "label": "큼"
+            }
+          ],
+          "answer": "3",
+          "cue": "신발 크기는?"
+        }
+      ]
+    },
+    {
+      "name": "생활 속 지시",
+      "questions": [
+        {
+          "id": "P7-1",
+          "prompt": "Push the green button.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "빨강"
+            },
+            {
+              "id": "2",
+              "label": "초록"
+            },
+            {
+              "id": "3",
+              "label": "파랑"
+            }
+          ],
+          "answer": "2",
+          "cue": "어떤 버튼인가요?"
+        },
+        {
+          "id": "P7-2",
+          "prompt": "Pick up two pencils.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "2자루"
+            },
+            {
+              "id": "2",
+              "label": "3자루"
+            },
+            {
+              "id": "3",
+              "label": "4자루"
+            }
+          ],
+          "answer": "1",
+          "cue": "연필을 몇 자루 집을까요?"
+        },
+        {
+          "id": "P7-3",
+          "prompt": "Turn off the light.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "켜기"
+            },
+            {
+              "id": "2",
+              "label": "옮기기"
+            },
+            {
+              "id": "3",
+              "label": "끄기"
+            }
+          ],
+          "answer": "3",
+          "cue": "불을 어떻게 할까요?"
+        },
+        {
+          "id": "P7-4",
+          "prompt": "Open the door.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "문 열기"
+            },
+            {
+              "id": "2",
+              "label": "문 닫기"
+            },
+            {
+              "id": "3",
+              "label": "문 잠그기"
+            }
+          ],
+          "answer": "1",
+          "cue": "무엇을 해야 하나요?"
+        },
+        {
+          "id": "P7-5",
+          "prompt": "Don't touch the red paint.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "파란색"
+            },
+            {
+              "id": "2",
+              "label": "빨간색"
+            },
+            {
+              "id": "3",
+              "label": "노란색"
+            }
+          ],
+          "answer": "2",
+          "cue": "만지면 안 되는 물감은 무슨 색인가요?"
+        },
+        {
+          "id": "P7-6",
+          "prompt": "Turn on the fan.",
+          "type": "choice",
+          "options": [
+            {
+              "id": "1",
+              "label": "선풍기 끄기"
+            },
+            {
+              "id": "2",
+              "label": "문 닫기"
+            },
+            {
+              "id": "3",
+              "label": "선풍기 켜기"
+            }
+          ],
+          "answer": "3",
+          "cue": "무엇을 해야 하나요?"
+        }
+      ]
+    }
+  ]
+}
