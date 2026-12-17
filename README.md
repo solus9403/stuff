@@ -6,3 +6,4 @@ Yacht Dice URL : https://yacht-english-harbor.pbw9403.chatgpt.site/
 
 Yacht Dice 설명 : https://www.youtube.com/watch?v=uGDbFEgj3Ro&t=49s
 
+CatchMind URL : https://sketch-relay-english.pbw9403.chatgpt.site/
